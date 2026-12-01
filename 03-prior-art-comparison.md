@@ -4058,3 +4058,69 @@ A feature not expressly recited in an examined claim should not automatically be
 The analysis does not independently establish anticipation, novelty, inventive step, obviousness, infringement, patent validity, or any final legal conclusion.
 
 A formal patentability or infringement assessment requires complete patent-document review, appropriate claim interpretation, relevant priority-date analysis, and application of the applicable patent-law standards.
+
+
+## Section 51 – Technical Feature-to-Evidence Traceability Matrix
+
+### 51.1 Objective
+
+This section establishes a traceability relationship between the important technical features of Claim 1 of US11923281B2 and their supporting locations in the patent document.
+
+The purpose is to improve the transparency, accuracy, and reproducibility of the technical analysis by identifying the relevant claim language, description disclosures, and figure references.
+
+### 51.2 Target Patent Reference
+
+- Patent Number: US11923281B2
+- Title: Semiconductor Package with Isolated Heat Spreader
+- Assignee: Texas Instruments Incorporated
+- Priority Date: 2019-12-30
+- Grant Publication Date: 2024-03-05
+- Primary Claim Under Review: Claim 1
+
+### 51.3 Feature-to-Evidence Traceability Matrix
+
+| No. | Technical Feature | Claim Evidence | Description / Figure Evidence |
+|---|---|---|---|
+| 1 | Metallic pad | Claim 1 – metallic pad | FIGS. 1A–1E; pad 22 |
+| 2 | First and second sets of leads | Claim 1 – two lead sets | FIGS. 1A–1E; leads 23 |
+| 3 | Two semiconductor dies attached to the metallic pad | Claim 1 – first and second dies attached to metallic pad | FIGS. 1A–1E; dies 40 and 50 |
+| 4 | Separate electrical connections to respective lead sets | Claim 1 – respective lead connections | FIGS. 1A–1E; wire bonds and leads |
+| 5 | Electrical connection between the two dies | Claim 1 – first die electrically connected to second die | FIG. 2; inter-die control connection |
+| 6 | Switching-control relationship | Claim 1 – first die controls switching of transistors in second die | FIG. 2; control die 50 and power-stage die 40 |
+| 7 | Heat spreader attached through electrically insulating material | Claim 1 – heat spreader attached to second die via insulating material | FIGS. 1A–1E; heat spreader 80 and insulating material 98 |
+| 8 | Exposed pad and protrusion | Claim 1 – exposed pad and protrusion | FIGS. 1A–1E; exposed pad 85 and protrusion 83 |
+| 9 | Mold compound covering specified package portions | Claim 1 – mold compound coverage | FIGS. 1A–1E; mold compound 70 |
+| 10 | Manufacturing arrangement | Not an additional limitation of Claim 1 | FIGS. 4A–4B, FIGS. 5A–5D and FIG. 6 |
+
+### 51.4 Evidence Interpretation
+
+The traceability matrix indicates that Claim 1 combines structural, electrical, functional, and thermal features within one semiconductor package architecture.
+
+The description and drawings provide implementation context for the claimed relationships, including the mounting of semiconductor dies, wire-bond connections, insulating interface, heat-spreader geometry, and mold-compound coverage.
+
+The figure references are supporting disclosure locations and should be read together with the actual claim language.
+
+### 51.5 Evidence Verification Notes
+
+1. Claim language is treated as the primary source for identifying express claim limitations.
+2. Description passages and figures are used to understand implementation details and component relationships.
+3. Reference numerals are used as identification aids and do not independently define claim scope.
+4. A figure may illustrate an embodiment without making every illustrated detail a limitation of Claim 1.
+5. Manufacturing steps are included as supporting technical context, not as additional limitations of the apparatus claim.
+
+### 51.6 Key Technical Findings
+
+1. The claimed architecture integrates two semiconductor dies on a common metallic pad.
+2. The dies have separate lead connections and an expressly recited electrical connection to each other.
+3. The first die performs a switching-control function for transistors in the second die.
+4. The heat spreader is attached to the second die through electrically insulating material.
+5. The exposed pad and protrusion define important heat-spreader structural features.
+6. Mold compound provides coverage of specified package components.
+
+### 51.7 Scope and Limitation
+
+This matrix is a technical evidence-mapping exercise based on Claim 1 and the identified description and figure references of US11923281B2.
+
+It does not independently establish novelty, inventive step, anticipation, infringement, or patent validity.
+
+A complete legal assessment requires review of the full patent record, appropriate claim construction, and relevant prior-art disclosures.
