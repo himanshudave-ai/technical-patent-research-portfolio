@@ -4124,3 +4124,94 @@ This matrix is a technical evidence-mapping exercise based on Claim 1 and the id
 It does not independently establish novelty, inventive step, anticipation, infringement, or patent validity.
 
 A complete legal assessment requires review of the full patent record, appropriate claim construction, and relevant prior-art disclosures.
+
+## 52. Claim Limitation Coverage and Evidence Gap Analysis
+
+### 52.1 Objective
+
+This section evaluates the evidence coverage of the principal technical limitations identified in Claim 1 of US11923281B2.
+
+The purpose is to determine whether each limitation is supported by the examined claim language, detailed description, drawings, and identified component relationships.
+
+The analysis distinguishes express claim language from supporting specification disclosure and identifies areas where additional verification may be useful.
+
+### 52.2 Evidence Coverage Rating Method
+
+The following qualitative ratings are used:
+
+| Rating | Meaning |
+|---|---|
+| Direct | The examined claim language expressly recites the limitation. |
+| Supported | The specification or drawings provide supporting technical disclosure or implementation context. |
+| Partial | Some aspects are supported, but a relationship, detail, or interpretation requires further verification. |
+| Further Verification | The available evidence reviewed in this analysis is insufficient for a confident assessment. |
+
+These ratings describe evidence coverage only. They do not determine legal sufficiency, novelty, or validity.
+
+### 52.3 Claim Limitation Coverage Matrix
+
+| No. | Claim 1 Limitation | Identified Evidence | Coverage |
+|---|---|---|---|
+| 1 | Metallic pad | Claim 1; component 22; package drawings | Direct |
+| 2 | First and second sets of leads | Claim 1; lead arrangement identified as component 23 | Direct |
+| 3 | First and second semiconductor dies attached to the metallic pad | Claim 1; die components 40 and 50; package arrangement in FIGS. 1A–1E | Direct |
+| 4 | First die electrically connected to the first lead set | Claim 1; wire-bond arrangement in the package description | Direct |
+| 5 | Second die electrically connected to the second lead set | Claim 1; wire-bond arrangement in the package description | Direct |
+| 6 | First die electrically connected to the second die | Claim 1; inter-die electrical connection described through wire-bond connections | Direct |
+| 7 | First die controls switching of transistors in the second die | Claim 1; functional relationship between control die 50 and power-stage die 40; FIG. 2 | Direct |
+| 8 | Heat spreader attached to the second die through electrically insulating material | Claim 1; heat spreader 80; insulating material 98; package description | Direct |
+| 9 | Heat spreader includes an exposed pad | Claim 1; exposed pad 85; heat-spreader drawings | Direct |
+| 10 | Heat spreader includes a protrusion extending from the exposed pad | Claim 1; protrusion 83; heat-spreader drawings | Direct |
+| 11 | Mold compound covers specified portions of the package components | Claim 1; mold compound 70; package cross-sectional drawings | Direct |
+
+### 52.4 Supporting Specification and Figure Evidence
+
+The following disclosure locations are relevant to the technical verification of the claim limitations:
+
+1. **FIGS. 1A–1E:** Package arrangement, metallic pad 22, semiconductor dies 40 and 50, leads, wire bonds, and heat-spreader arrangement.
+2. **FIG. 2:** Functional relationship between the control die and power-stage die.
+3. **FIGS. 5A–5D:** Manufacturing and assembly illustrations relating to die mounting, wire bonding, insulating material placement, heat-spreader alignment, and molding.
+4. **FIG. 6:** Manufacturing flowchart.
+5. **Component 98:** Electrically insulating material positioned at the die-to-heat-spreader interface.
+6. **Components 80, 83, and 85:** Heat spreader, protrusion, and exposed pad.
+
+The exact paragraph numbers and drawing callouts should be checked against the original patent document before preparing a final evidence citation schedule.
+
+### 52.5 Identified Evidence Gaps and Verification Requirements
+
+Although the examined claim language directly recites the listed limitations, the following matters require careful verification:
+
+1. Confirm the precise wire-bond paths connecting each die to its respective lead set and connecting the two dies.
+2. Verify the exact functional interpretation of the first die as the control die and the second die as the power-stage die using the relevant description and FIG. 2.
+3. Confirm the physical position and extent of electrically insulating material 98 at the interface between the second die and heat spreader.
+4. Verify the geometrical relationship between exposed pad 85 and protrusion 83 using the relevant heat-spreader drawings.
+5. Confirm the portions of the dies, metallic pad, heat spreader, and associated package components covered by mold compound 70.
+6. Check whether any implementation details described in the specification are examples rather than mandatory limitations of Claim 1.
+
+### 52.6 Evidence Quality and Interpretation
+
+The claim language provides direct evidence for the principal limitations listed in the coverage matrix.
+
+The detailed description and drawings provide additional technical context for understanding the physical arrangement, electrical connections, functional interaction, and thermal interface.
+
+However, a component reference numeral or drawing alone should not replace verification of the relevant claim language and its stated relationships.
+
+The distinction between an expressly claimed limitation and an implementation detail described only in the specification must be maintained throughout the analysis.
+
+### 52.7 Key Technical Findings
+
+1. All 11 principal limitations identified in the current Claim 1 breakdown have corresponding express claim language.
+2. The specification and drawings provide supporting context for the physical and functional relationships among the package components.
+3. The electrical interconnections, control relationship, and insulated heat-spreader interface are important relationship-level features requiring careful evidence verification.
+4. The exposed pad and protrusion should be evaluated as related structural features of the heat spreader.
+5. Manufacturing disclosures provide implementation context but should not automatically be treated as additional apparatus claim limitations.
+
+### 52.8 Scope and Limitation
+
+This section is a preliminary technical evidence-coverage assessment based on the examined Claim 1 language and identified portions of the patent specification and drawings.
+
+The ratings do not independently establish anticipation, novelty, inventive step, infringement, or patent validity.
+
+A complete assessment requires verification of the original patent text, drawings, prosecution history where relevant, and all potentially material prior-art disclosures.
+
+The analysis is informational and technical in nature and does not constitute legal advice.
