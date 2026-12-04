@@ -4314,3 +4314,100 @@ A feature not expressly recited in an examined independent claim should not auto
 The identified similarities and differences do not independently establish anticipation, novelty, inventive step, obviousness, infringement, or patent validity.
 
 A formal patentability assessment requires complete claim construction, examination of the relevant patent records, and consideration of all potentially material prior-art references.
+
+## 54. Evidence Traceability and Verification Checklist
+
+### 54.1 Purpose of Evidence Traceability
+
+Evidence traceability ensures that each technical observation in this report can be connected to a specific claim limitation, description passage, figure, or other relevant portion of the examined patent documents.
+
+The purpose is to improve the transparency, reproducibility, and technical reliability of the comparison.
+
+### 54.2 Target Patent Reference
+
+The primary document examined is US11923281B2.
+
+The verification process should identify:
+
+1. The exact wording of each relevant Claim 1 limitation.
+2. The description passages explaining the metallic pad and semiconductor dies.
+3. The disclosed electrical connections between the dies and lead sets.
+4. The switching-control relationship between the first and second dies.
+5. The insulating interface between the second die and heat spreader.
+6. The exposed-pad and protrusion features of the heat spreader.
+7. The mold-compound coverage described in the claim and specification.
+
+### 54.3 Earlier Patent Reference
+
+The earlier document examined is US20160005675A1.
+
+The verification process should identify:
+
+1. The wording of its examined Claim 1.
+2. The first and second heat-sink arrangements.
+3. The first and second electronic chips.
+4. The interfacing substrate and its conductive layers.
+5. The disclosed electrical connections involving the substrate.
+6. The dielectric core described within the interfacing substrate.
+7. The encapsulation features, including the relevant dependent claim.
+
+### 54.4 Claim-to-Evidence Traceability
+
+Each comparison statement should be supported by an identifiable source location.
+
+The evidence record should distinguish between:
+
+- Express claim language.
+- Description-based technical explanations.
+- Figure-based structural observations.
+- Engineering interpretations derived from the disclosed arrangement.
+
+An engineering interpretation should not be presented as though it were verbatim claim language.
+
+### 54.5 Verification of Technical Relationships
+
+The reviewer should verify not only whether individual components are disclosed, but also how those components are connected and arranged.
+
+Particular attention should be given to:
+
+1. The mounting relationship between the dies and metallic pad.
+2. The electrical relationship between the two dies.
+3. The switching-control relationship between the dies.
+4. The physical and insulating relationship between the second die and heat spreader.
+5. The relationship between the exposed pad and protrusion.
+6. The coverage relationship involving the mold compound.
+
+### 54.6 Evidence Quality Checks
+
+Before relying on a technical observation, verify that:
+
+1. The cited passage belongs to the correct patent document.
+2. The cited figure or reference numeral is correctly identified.
+3. The observation accurately reflects the source disclosure.
+4. The distinction between claim language and description language is maintained.
+5. No technical relationship has been inferred beyond what the evidence reasonably supports.
+6. Any uncertainty or incomplete verification is clearly recorded.
+
+### 54.7 Outstanding Verification Points
+
+The following items should remain open for further review where complete source verification has not yet been documented:
+
+1. Full claim-set comparison of both patent documents.
+2. Verification of all potentially relevant figures and embodiments.
+3. Review of additional potentially material prior-art references.
+4. Verification of priority dates and relevant publication history.
+5. Review of the complete prosecution and legal status records, where relevant.
+
+### 54.8 Key Technical Findings
+
+Evidence traceability strengthens the reliability of the comparison by connecting each technical conclusion to its supporting source.
+
+The distinction between component similarity and the claimed relationship between components remains important.
+
+The target and earlier patent documents disclose different semiconductor package arrangements, and their complete technical disclosures must be evaluated before reaching any broader conclusion.
+
+### 54.9 Scope and Limitation
+
+This checklist is a technical documentation and verification framework. It does not independently establish anticipation, novelty, inventive step, obviousness, infringement, or patent validity.
+
+Any final legal assessment requires examination of the complete patent records, relevant prior-art documents, claim construction, and applicable patent-law standards.
