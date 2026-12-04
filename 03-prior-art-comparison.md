@@ -4411,3 +4411,71 @@ The target and earlier patent documents disclose different semiconductor package
 This checklist is a technical documentation and verification framework. It does not independently establish anticipation, novelty, inventive step, obviousness, infringement, or patent validity.
 
 Any final legal assessment requires examination of the complete patent records, relevant prior-art documents, claim construction, and applicable patent-law standards.
+
+## 55. Claim Limitation Dependency and Combination Analysis
+
+### 55.1 Objective
+
+This section examines how the individual limitations of Claim 1 of US11923281B2 operate together to define the claimed semiconductor package architecture.
+
+The purpose is to understand the technical dependency between the structural, electrical, functional, and thermal features rather than evaluating each component in isolation.
+
+### 55.2 Structural Dependency
+
+The first and second semiconductor dies are attached to a common metallic pad.
+
+This mounting arrangement establishes the physical foundation for integrating the two dies within the same semiconductor package.
+
+The lead sets provide separate external electrical connection paths for the respective dies.
+
+### 55.3 Electrical Dependency
+
+Claim 1 specifies electrical connections between the first die and the first lead set, and between the second die and the second lead set.
+
+It also expressly recites an electrical connection between the first and second dies.
+
+These relationships must be considered together when interpreting the package's electrical architecture.
+
+### 55.4 Functional Dependency
+
+The first semiconductor die is configured to control switching of transistors in the second semiconductor die.
+
+This limitation establishes a functional relationship between the two dies beyond their physical integration and electrical connectivity.
+
+The switching-control relationship is an important part of the combined claim architecture.
+
+### 55.5 Thermal and Electrical Isolation Dependency
+
+The heat spreader is attached to the second semiconductor die through electrically insulating material.
+
+This arrangement combines a thermal-management structure with an electrically insulating interface.
+
+The heat spreader also includes an exposed pad and a protrusion, which define additional structural features of the claimed arrangement.
+
+### 55.6 Encapsulation Dependency
+
+The mold compound covers specified portions of the first die, second die, metallic pad, and heat spreader.
+
+This limitation defines the package-level encapsulation relationship and must be considered alongside the exposed portions of the package structure.
+
+### 55.7 Combined Technical Interpretation
+
+The examined Claim 1 combines the following relationships:
+
+1. Common metallic-pad mounting of two semiconductor dies.
+2. Separate electrical connections to corresponding lead sets.
+3. Electrical interconnection between the two dies.
+4. Switching control by the first die over transistors in the second die.
+5. Heat-spreader attachment through electrically insulating material.
+6. Exposed-pad and protrusion geometry of the heat spreader.
+7. Mold-compound coverage of specified package components.
+
+The combined arrangement defines the technical architecture more completely than any individual component considered separately.
+
+### 55.8 Scope and Limitation
+
+This section provides a technical interpretation of the relationships expressly recited in the examined Claim 1 of US11923281B2.
+
+It does not establish that the claimed combination is novel, inventive, non-obvious, or patentable over any particular prior-art reference.
+
+A complete patentability assessment requires consideration of all claim limitations, relevant disclosures, priority dates, and applicable legal standards.
