@@ -4556,3 +4556,65 @@ The questions do not imply that the patent lacks technical disclosure or that an
 Any final technical conclusion must be supported by the complete patent documents and appropriate engineering evidence.
 
 This section does not independently establish novelty, inventive step, anticipation, infringement, or patent validity.   
+
+## 57. Technical Evidence Traceability Matrix
+
+### 57.1 Objective
+
+This section establishes a traceable relationship between the principal technical limitations of Claim 1 of US11923281B2 and their supporting locations in the patent disclosure.
+
+The matrix identifies the claim language, relevant specification or figure references, and the technical significance of each limitation.
+
+### 57.2 Evidence Traceability Matrix
+
+| No. | Technical Feature | Claim Reference | Supporting Disclosure / Figure | Technical Significance |
+|---|---|---|---|---|
+| 1 | Metallic pad and two sets of leads | Claim 1 | Package structure in FIGS. 1A–1E | Establishes the package's mounting and external connection structure |
+| 2 | First and second semiconductor dies attached to the metallic pad | Claim 1 | FIGS. 1A–1E; description of dies 40 and 50 and metallic pad 22 | Establishes the common mounting arrangement |
+| 3 | Separate electrical connections between dies and corresponding lead sets | Claim 1 | FIGS. 1A–1E; wire-bond arrangement | Establishes the electrical connection paths |
+| 4 | Electrical connection between the two semiconductor dies | Claim 1 | FIGS. 1A–1E; wire bonds 37 and 39 | Establishes die-to-die electrical interconnection |
+| 5 | First die controls switching of transistors in the second die | Claim 1 | FIG. 2; description of control die 50 and power-stage die 40 | Establishes the functional switching-control relationship |
+| 6 | Heat spreader attached to the second die through electrically insulating material | Claim 1 | FIGS. 1A–1E; heat spreader 80 and insulating material 98 | Establishes the thermal interface and electrical isolation arrangement |
+| 7 | Exposed pad and protrusion of the heat spreader | Claim 1 | FIGS. 1A–1E; exposed pad 85 and protrusion 83 | Defines the heat-spreader geometry |
+| 8 | Mold compound covering specified package components | Claim 1 | FIGS. 1A–1E; mold compound 70 | Establishes the package encapsulation arrangement |
+
+### 57.3 Manufacturing Evidence References
+
+The manufacturing disclosure provides additional context for understanding how the claimed package architecture may be assembled.
+
+| Manufacturing Stage | Supporting Figure | Technical Observation |
+|---|---|---|
+| Die mounting | FIG. 5A–5D | Illustrates the package assembly sequence involving semiconductor dies and metallic pad |
+| Wire bonding | FIG. 5A–5D | Provides manufacturing context for electrical interconnections |
+| Insulating material placement | FIG. 5A–5D | Illustrates placement of the electrically insulating interface |
+| Heat-spreader alignment | FIG. 5A–5D | Provides context for positioning the heat spreader |
+| Molding and package formation | FIG. 5A–5D | Illustrates encapsulation and package formation |
+| Manufacturing flow | FIG. 6 | Provides an overview of the disclosed manufacturing sequence |
+
+### 57.4 Evidence Interpretation
+
+The traceability matrix identifies the relationship between the limitations expressly recited in Claim 1 and the corresponding technical disclosures.
+
+The claim language defines the limitations to be evaluated, while the specification and figures provide additional context regarding component arrangements and implementation.
+
+The figure references are supporting disclosure locations and should not automatically be interpreted as additional limitations of Claim 1.
+
+### 57.5 Evidence Verification Requirements
+
+For a complete evidence record, each reference should be checked against the original patent document.
+
+The verification process should include:
+
+1. Confirming the exact claim language.
+2. Checking the relevant figure and reference numerals.
+3. Reviewing the associated description.
+4. Confirming that the cited disclosure supports the stated technical observation.
+5. Recording any ambiguity or limitation in the interpretation.
+
+### 57.6 Scope and Limitation
+
+This matrix is a technical evidence-traceability tool based on the examined Claim 1 and identified specification and figure references of US11923281B2.
+
+It does not independently establish anticipation, novelty, inventive step, obviousness, infringement, or patent validity.
+
+A complete legal assessment requires full-document review, appropriate claim construction, and examination of all potentially relevant prior-art references.
