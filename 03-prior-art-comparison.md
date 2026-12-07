@@ -4618,3 +4618,98 @@ This matrix is a technical evidence-traceability tool based on the examined Clai
 It does not independently establish anticipation, novelty, inventive step, obviousness, infringement, or patent validity.
 
 A complete legal assessment requires full-document review, appropriate claim construction, and examination of all potentially relevant prior-art references.
+
+## 58. Prior-Art Evidence Mapping and Technical Gap Analysis
+
+### 58.1 Objective
+
+This section compares the examined Claim 1 of US11923281B2 with the relevant disclosure of US20160005675A1.
+
+The objective is to identify technical similarities, differences in component arrangement, and limitations that are not established in the examined earlier Claim 1.
+
+The comparison focuses on structural, electrical, functional, and thermal relationships.
+
+### 58.2 Prior-Art Reference Details
+
+| Parameter | Target Patent | Earlier Reference |
+|---|---|---|
+| Publication number | US11923281B2 | US20160005675A1 |
+| Title | Semiconductor Package with Isolated Heat Spreader | Double Sided Cooling Chip Package and Method of Manufacturing the Same |
+| Applicant / Assignee | Texas Instruments Incorporated | Infineon Technologies AG |
+| Priority date | 2019-12-30 | 2014-07-07 |
+| Publication / Grant date | 2024-03-05 | 2016-01-07 |
+| Main technical focus | Semiconductor package with an electrically isolated heat spreader | Double-sided cooling using stacked chips, an interfacing substrate, and two heat sinks |
+
+### 58.3 Element-by-Element Evidence Mapping
+
+| No. | Target Claim 1 Feature | Earlier Reference Disclosure | Preliminary Technical Assessment |
+|---|---|---|---|
+| 1 | Two semiconductor dies attached to a common metallic pad | First and second electronic chips arranged in a stacked configuration with an interfacing substrate between them | Both concern multiple chips, but the mounting arrangements differ |
+| 2 | First and second sets of leads | Electrical contact pads and side contacts are disclosed | Similar external electrical connection purpose; exact claimed lead-set arrangement is not established |
+| 3 | Separate electrical connections from respective dies to corresponding lead sets | Electrical circuitry on the interfacing substrate and wire-bond connections to contact pads are disclosed | Electrical interconnection is present, but the specific target relationship is not established |
+| 4 | Electrical connection between the two dies | Electrical circuitry on the interfacing substrate connects with the electronic chips | Related electrical interconnection concept using a different disclosed structure |
+| 5 | First die controls switching of transistors in the second die | Power chips and electrical circuitry are disclosed; equivalent switching-control relationship is not established in the examined Claim 1 | Functional limitation requires separate verification |
+| 6 | Heat spreader attached to the second die through electrically insulating material | First and second heat sinks are attached to respective chips; a dielectric core may be present inside the interfacing substrate | Different thermal and insulating-interface arrangements |
+| 7 | Heat spreader with an exposed pad and protrusion | Two heat sinks and exposed package contacts are disclosed | The specific exposed-pad and protrusion relationship is not established in the examined Claim 1 |
+| 8 | Mold compound covering specified package components | Encapsulation of the chips and interfacing substrate is disclosed, including in dependent Claim 4 | Encapsulation is a shared package concept, but the claimed coverage relationships require separate comparison |
+
+### 58.4 Structural Arrangement Analysis
+
+The target patent describes two semiconductor dies attached to a common metallic pad, together with separate lead connections and an electrically isolated heat-spreader arrangement.
+
+The earlier reference describes a stacked chip arrangement in which an interfacing substrate is positioned between two electronic chips. The chips are attached to separate heat sinks to support double-sided cooling.
+
+The principal structural distinction is therefore the relationship between the chips, supporting structures, and thermal-management components.
+
+### 58.5 Electrical Interconnection Analysis
+
+The earlier reference describes conductive circuitry on the interfacing substrate, including conductive layers on opposite main surfaces.
+
+The target patent expressly recites an electrical connection between the first and second semiconductor dies and separate connections to corresponding lead sets.
+
+Although both disclosures address electrical connectivity, the disclosed interconnection structures and their relationships should not be treated as identical without further claim-level analysis.
+
+### 58.6 Thermal and Insulating Interface Analysis
+
+The earlier reference describes a dielectric core within the interfacing substrate, which may comprise ceramic or polyimide material.
+
+This dielectric core is structurally different from the target patent's electrically insulating material positioned between the semiconductor die and heat spreader.
+
+The earlier reference also describes two heat sinks associated with the respective chips, whereas the target claim recites a heat spreader attached to the second die through electrically insulating material.
+
+These differences should be evaluated as complete structural relationships rather than by comparing the general presence of insulating or heat-conductive materials alone.
+
+### 58.7 Preliminary Technical Gap Observations
+
+The following points require particular attention during further prior-art analysis:
+
+1. Common metallic-pad mounting versus a stacked chip arrangement with an intervening substrate.
+2. The target claim's expressly recited switching-control relationship between the two dies.
+3. The different locations and functions of the insulating structures.
+4. Separate heat-sink attachment in the earlier reference versus the target heat-spreader attachment arrangement.
+5. The target claim's exposed-pad and protrusion geometry.
+6. The specific electrical relationships between the dies and their corresponding lead sets.
+7. The different encapsulation coverage relationships.
+
+These are preliminary technical distinctions based on the examined claim language and identified disclosures.
+
+### 58.8 Further Verification Requirements
+
+Before drawing any broader conclusion, the following should be verified:
+
+1. The complete independent and dependent claims of both patent documents.
+2. The relevant drawings and component reference numerals.
+3. The exact description of the interfacing substrate and dielectric core in the earlier reference.
+4. The target patent's heat-spreader and electrically insulating material arrangement.
+5. The priority dates and complete prosecution records where relevant.
+6. Additional potentially material prior-art documents.
+
+### 58.9 Scope and Limitation
+
+This section provides a preliminary technical comparison of US11923281B2 and US20160005675A1.
+
+A feature not expressly recited in the examined earlier Claim 1 should not automatically be treated as absent from the complete earlier patent disclosure.
+
+The identified differences do not independently establish novelty, inventive step, non-obviousness, anticipation, infringement, or patent validity.
+
+A formal patentability assessment requires complete claim construction, examination of all relevant disclosures, and application of the appropriate patent-law standards.
