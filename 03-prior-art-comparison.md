@@ -4782,3 +4782,83 @@ This section provides a technical interpretation of the relationships recited in
 The engineering interpretations should be read alongside the original claim language, drawings, and detailed description.
 
 This analysis does not independently establish novelty, inventive step, anticipation, infringement, or patent validity. Any legal conclusion requires complete claim interpretation and review of relevant patent records.
+
+## 60. Claim 1 – Component Dependency and Relationship Mapping
+
+### 60.1 Objective
+
+This section examines the component dependencies and technical relationships established by Claim 1 of US11923281B2.
+
+The purpose is to identify how individual package components are structurally and functionally connected within the claimed semiconductor architecture.
+
+### 60.2 Component Dependency Classification
+
+The principal component relationships can be classified as follows:
+
+| Primary Component | Related Component | Expressly Recited Relationship |
+|---|---|---|
+| First semiconductor die | Metallic pad | Attached to the metallic pad |
+| Second semiconductor die | Metallic pad | Attached to the metallic pad |
+| First semiconductor die | First lead set | Electrically connected |
+| Second semiconductor die | Second lead set | Electrically connected |
+| First semiconductor die | Second semiconductor die | Electrically connected |
+| First semiconductor die | Transistors in second die | Controls switching |
+| Heat spreader | Second semiconductor die | Attached through electrically insulating material |
+| Heat spreader | Exposed pad and protrusion | Includes both structural features |
+| Mold compound | Package components | Covers specified portions |
+
+### 60.3 Structural Dependency Analysis
+
+Both semiconductor dies are attached to a common metallic pad.
+
+This establishes a shared mounting relationship within the package rather than describing the two dies as mounted on separate metallic pads.
+
+The heat spreader has a separate attachment relationship with the second semiconductor die through electrically insulating material.
+
+These two mounting relationships should be evaluated independently because the metallic pad and heat spreader are distinct package structures.
+
+### 60.4 Electrical Dependency Analysis
+
+Claim 1 establishes three important electrical relationships:
+
+1. The first semiconductor die is electrically connected to the first set of leads.
+2. The second semiconductor die is electrically connected to the second set of leads.
+3. The first and second semiconductor dies are electrically connected to each other.
+
+These relationships define both external electrical connectivity and internal die-to-die connectivity.
+
+### 60.5 Functional Dependency Analysis
+
+The first semiconductor die is configured to control switching of transistors in the second semiconductor die.
+
+This limitation establishes a functional relationship between the two dies.
+
+The functional relationship should not be treated as interchangeable with the physical attachment or electrical connection limitations. Each describes a different aspect of the claimed architecture.
+
+### 60.6 Thermal and Electrical Isolation Dependency
+
+The heat spreader is attached to the second semiconductor die through electrically insulating material.
+
+This arrangement combines a physical attachment relationship with an electrical-isolation feature.
+
+The exposed pad and protrusion are additional structural features of the heat spreader.
+
+The analysis should distinguish the heat-spreader attachment interface from the electrical connections between the semiconductor dies.
+
+### 60.7 Consolidated Technical Findings
+
+1. The two semiconductor dies share a common metallic-pad mounting structure.
+2. Each die has an expressly recited connection to its respective lead set.
+3. An electrical connection between the two dies is expressly required.
+4. A switching-control relationship connects the first die functionally to transistors in the second die.
+5. The heat spreader has a separate attachment relationship with the second die through electrically insulating material.
+6. The exposed pad and protrusion define additional heat-spreader geometry.
+7. Mold compound covers specified portions of the package components.
+
+### 60.8 Scope and Limitation
+
+This dependency mapping is a technical interpretation of the relationships expressly recited in Claim 1 of US11923281B2.
+
+The table does not replace the original claim language or establish additional limitations beyond those recited in the claim.
+
+The analysis does not independently establish novelty, inventive step, anticipation, infringement, or patent validity. Any legal conclusion requires complete claim construction and examination of relevant patent records.
