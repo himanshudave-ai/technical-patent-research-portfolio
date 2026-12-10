@@ -4862,3 +4862,73 @@ This dependency mapping is a technical interpretation of the relationships expre
 The table does not replace the original claim language or establish additional limitations beyond those recited in the claim.
 
 The analysis does not independently establish novelty, inventive step, anticipation, infringement, or patent validity. Any legal conclusion requires complete claim construction and examination of relevant patent records.
+
+## 61. Technical Dependency and Interaction Analysis
+
+### 61.1 Purpose of Dependency Analysis
+
+This section examines how the structural, electrical, functional, and thermal features of Claim 1 of US11923281B2 interact within the semiconductor package.
+
+The objective is to understand the claimed relationships between components rather than evaluating each component independently.
+
+### 61.2 Die-to-Metallic-Pad Relationship
+
+The first and second semiconductor dies are attached to a common metallic pad.
+
+This arrangement establishes a shared mechanical mounting structure for both dies within the package.
+
+The metallic pad forms an important part of the package architecture and is distinct from the separately recited heat spreader.
+
+### 61.3 Electrical Interconnection Between Dies
+
+Claim 1 expressly requires an electrical connection between the first and second semiconductor dies.
+
+Each die also has an electrical connection to its respective lead set.
+
+These relationships define the electrical connectivity among the semiconductor dies and external package connections.
+
+### 61.4 Functional Dependency Between Dies
+
+The first semiconductor die performs a switching-control function for transistors in the second semiconductor die.
+
+This establishes a functional relationship between the two dies beyond their physical mounting and electrical interconnection.
+
+The control function should be interpreted according to the exact language of Claim 1 and the supporting description.
+
+### 61.5 Die-to-Heat-Spreader Interface
+
+The heat spreader is attached to the second semiconductor die through electrically insulating material.
+
+This relationship combines thermal management with electrical isolation at the die-to-heat-spreader interface.
+
+The insulating interface is a separate structural relationship from the attachment of both dies to the common metallic pad.
+
+### 61.6 Heat-Spreader Geometry and Package Integration
+
+Claim 1 identifies an exposed pad and a protrusion extending from the exposed pad as parts of the heat spreader.
+
+These features define the claimed heat-spreader geometry and should be evaluated together with its attachment to the second die.
+
+The surrounding package structure must also be considered when interpreting the arrangement.
+
+### 61.7 Combined Technical Interaction
+
+The principal relationships identified in Claim 1 can be summarized as follows:
+
+1. The common metallic pad provides the mounting relationship for both semiconductor dies.
+2. The lead connections establish electrical interfaces for the respective dies.
+3. The electrical connection links the two dies.
+4. The first die provides switching control for transistors in the second die.
+5. The insulating material separates the second die electrically from the heat spreader.
+6. The exposed pad and protrusion define structural features of the heat spreader.
+7. The mold compound covers specified portions of the package components.
+
+These relationships collectively define the claimed package architecture.
+
+### 61.8 Scope and Limitation
+
+This analysis is a technical interpretation of the relationships expressly recited in Claim 1 of US11923281B2.
+
+It does not establish that the claimed arrangement is novel, inventive, non-obvious, or patentable over any particular prior-art reference.
+
+Any patentability or infringement assessment requires complete claim interpretation, examination of relevant patent disclosures, and application of appropriate legal standards.
