@@ -5267,3 +5267,80 @@ The suggested verification methods are proposed engineering approaches and are n
 A quantitative risk assessment would require material specifications, operating conditions, design tolerances, failure data, and experimental validation.
 
 This section does not independently establish product reliability, patent validity, novelty, inventive step, anticipation, obviousness, or infringement.
+
+### 66. Design Validation and Verification Framework
+
+#### 66.1 Objective
+
+This section outlines a proposed engineering framework for validating the semiconductor package architecture disclosed in US11923281B2.
+
+The framework focuses on the structural, electrical, thermal, and manufacturing relationships described in Claim 1 and the associated patent specification.
+
+#### 66.2 Structural Verification
+
+The structural verification process should examine:
+
+1. Mounting of both semiconductor dies on the common metallic pad.
+2. Positioning and attachment of the heat spreader.
+3. Placement of electrically insulating material between the second die and heat spreader.
+4. Geometry of the exposed pad and protrusion.
+5. Mold compound coverage of the specified package components.
+
+Appropriate dimensional inspection, cross-sectional examination, and package imaging may be considered.
+
+#### 66.3 Electrical Verification
+
+The electrical verification process should evaluate:
+
+1. Electrical connections between the first die and its corresponding lead set.
+2. Electrical connections between the second die and its corresponding lead set.
+3. Electrical interconnection between the two semiconductor dies.
+4. Switching-control functionality of the first die over transistors in the second die.
+5. Electrical isolation between the second die and heat spreader.
+
+Continuity measurements, functional testing, and insulation testing may be used as appropriate.
+
+#### 66.4 Thermal Verification
+
+Thermal verification should examine:
+
+1. Heat transfer through the second semiconductor die.
+2. Thermal-interface behaviour of the electrically insulating material.
+3. Heat-spreader temperature distribution.
+4. Thermal interaction between the package and external cooling arrangements.
+5. Temperature variation under defined operating conditions.
+
+Thermal simulation and controlled experimental testing may support this evaluation.
+
+#### 66.5 Manufacturing Verification
+
+Manufacturing verification may include:
+
+1. Die placement and attachment inspection.
+2. Wire-bond connection inspection.
+3. Insulating-material placement verification.
+4. Heat-spreader alignment inspection.
+5. Mold compound coverage and package integrity checks.
+
+The verification methods should be selected according to the actual manufacturing process and applicable quality requirements.
+
+#### 66.6 Verification Matrix
+
+| Verification Area | Key Parameter | Suggested Method |
+|---|---|---|
+| Structural | Die and metallic-pad arrangement | Dimensional and cross-sectional inspection |
+| Electrical | Lead and die interconnections | Continuity and functional testing |
+| Switching control | Control relationship between dies | Switching waveform analysis |
+| Electrical isolation | Die-to-heat-spreader isolation | Insulation testing |
+| Thermal | Heat-spreader performance | Thermal characterization |
+| Manufacturing | Component alignment and encapsulation | Process inspection |
+
+#### 66.7 Scope and Limitation
+
+This framework presents proposed engineering verification activities based on the disclosed package architecture.
+
+The listed procedures are analytical recommendations and should not be interpreted as tests necessarily performed or reported in the patent.
+
+No measured performance improvement, reliability outcome, or experimental result is established by this section.
+
+The framework does not independently establish novelty, inventive step, anticipation, obviousness, infringement, or patent validity.
