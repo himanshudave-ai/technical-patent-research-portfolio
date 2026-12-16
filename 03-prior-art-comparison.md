@@ -5344,3 +5344,94 @@ The listed procedures are analytical recommendations and should not be interpret
 No measured performance improvement, reliability outcome, or experimental result is established by this section.
 
 The framework does not independently establish novelty, inventive step, anticipation, obviousness, infringement, or patent validity.
+
+### 67. Technical Performance Evaluation Framework
+
+#### 67.1 Objective
+
+This section presents a proposed framework for evaluating the technical performance of the semiconductor package architecture disclosed in US11923281B2.
+
+The evaluation focuses on electrical behaviour, switching functionality, thermal characteristics, and package-level performance associated with the relationships recited in Claim 1.
+
+#### 67.2 Electrical Performance Evaluation
+
+Electrical performance evaluation should consider:
+
+1. Electrical continuity between each semiconductor die and its corresponding lead set.
+2. Electrical interconnection between the first and second semiconductor dies.
+3. Electrical isolation between the second semiconductor die and the heat spreader.
+4. Electrical behaviour of the package under defined operating conditions.
+5. Possible variations in electrical characteristics across operating conditions.
+
+Suggested evaluation methods include continuity measurements, insulation testing, and electrical characterization.
+
+#### 67.3 Switching Performance Evaluation
+
+The switching-control relationship between the first die and transistors in the second die is an important functional aspect of the claimed architecture.
+
+The evaluation may consider:
+
+1. Control-signal behaviour from the first semiconductor die.
+2. Switching response of the transistors in the second semiconductor die.
+3. Switching waveform characteristics.
+4. Signal integrity and timing behaviour.
+5. Functional consistency under defined operating conditions.
+
+Oscilloscope-based waveform analysis and controlled functional testing may be considered.
+
+#### 67.4 Thermal Performance Evaluation
+
+Thermal evaluation should focus on the heat-transfer path and heat-spreader arrangement.
+
+Relevant parameters may include:
+
+1. Temperature distribution across the semiconductor package.
+2. Thermal behaviour of the electrically insulating interface.
+3. Heat transfer from the second semiconductor die towards the heat spreader.
+4. Heat-spreader temperature variation under operating conditions.
+5. Thermal interaction with external cooling arrangements.
+
+Thermal simulation and experimental characterization may be used to evaluate these parameters.
+
+#### 67.5 Package-Level Performance Evaluation
+
+Package-level evaluation may examine:
+
+1. Mechanical integrity of the assembled package.
+2. Stability of die attachment and electrical connections.
+3. Heat-spreader attachment and alignment.
+4. Integrity of mold compound coverage.
+5. Behaviour of package interfaces under defined environmental conditions.
+
+The evaluation should consider the interaction between electrical, thermal, and mechanical characteristics.
+
+#### 67.6 Performance Evaluation Matrix
+
+| Performance Area | Evaluation Parameter | Suggested Evaluation Method |
+|---|---|---|
+| Electrical | Die-to-lead continuity | Electrical continuity testing |
+| Electrical isolation | Die-to-heat-spreader isolation | Insulation testing |
+| Switching | Control and switching response | Waveform analysis |
+| Signal integrity | Switching-signal behaviour | Electrical characterization |
+| Thermal | Package temperature distribution | Thermal characterization |
+| Heat spreading | Heat-spreader thermal behaviour | Thermal simulation and testing |
+| Mechanical | Package and interface integrity | Mechanical inspection |
+| Package reliability | Stability under defined conditions | Reliability testing |
+
+#### 67.7 Performance Evaluation Considerations
+
+The evaluation results should be interpreted in relation to the package configuration, test conditions, material properties, and operating environment.
+
+A meaningful comparison between alternative package arrangements would require consistent test conditions and clearly defined performance parameters.
+
+The evaluation should distinguish between measured results, simulation outputs, and theoretical engineering interpretations.
+
+#### 67.8 Scope and Limitation
+
+This section presents a proposed technical performance evaluation framework based on the disclosed semiconductor package architecture.
+
+The evaluation parameters and methods are engineering recommendations and should not be interpreted as experimental procedures necessarily performed or results reported in the patent.
+
+No numerical performance improvement, thermal advantage, switching improvement, or reliability outcome is established by this analysis.
+
+The framework does not independently establish novelty, inventive step, anticipation, obviousness, infringement, or patent validity.
