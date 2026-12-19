@@ -5665,3 +5665,108 @@ The identified benefits are not quantified or experimentally verified by this an
 No conclusion regarding superior efficiency, switching performance, thermal performance, reliability, commercial advantage, novelty, inventive step, anticipation, infringement, or patent validity is established.
 
 A complete assessment would require detailed design information, verified material properties, operating conditions, simulation results, and experimental validation.
+
+## 70. Claim Construction and Technical Terminology Review
+
+### 70.1 Objective of the Review
+
+This section reviews important technical terms and component relationships recited in Claim 1 of US11923281B2.
+
+The purpose is to understand how the terminology defines the semiconductor package architecture, electrical connectivity, switching-control functionality, and thermal-management arrangement.
+
+The discussion is a technical interpretation and does not replace formal legal claim construction.
+
+### 70.2 Review of Important Technical Terms
+
+| Technical Term | Engineering Interpretation | Relevance to Claim 1 |
+|---|---|---|
+| Metallic Pad | A conductive metallic package structure that provides a mounting platform for semiconductor dies. | Both semiconductor dies are attached to the metallic pad. |
+| First Semiconductor Die | A semiconductor chip performing the claimed control function. | It controls switching of transistors in the second die. |
+| Second Semiconductor Die | A semiconductor chip containing the transistors subject to the claimed switching control. | It is attached to the metallic pad and connected to the heat spreader through insulating material. |
+| First and Second Lead Sets | Separate groups of conductive package terminals. | Each die has an electrical connection to its respective lead set. |
+| Electrical Connection | A conductive path enabling electrical communication between components. | The two dies are electrically connected to each other. |
+| Switching Control | A functional relationship in which one semiconductor die controls switching of transistors in another die. | It defines a specific functional relationship between the two dies. |
+| Electrically Insulating Material | Material intended to provide electrical isolation between conductive structures. | It is positioned in the attachment arrangement between the second die and heat spreader. |
+| Heat Spreader | A structure intended to distribute or transfer heat away from a semiconductor component. | It is attached to the second die through electrically insulating material. |
+| Exposed Pad | A portion of the heat spreader identified as an exposed structural feature. | It forms part of the claimed heat-spreader geometry. |
+| Protrusion | A portion extending from the exposed pad. | It defines additional heat-spreader geometry. |
+| Mold Compound | Encapsulation material used around specified package components. | It covers specified portions of the dies, metallic pad, and heat spreader. |
+
+### 70.3 Interpretation of Component Relationships
+
+The technical meaning of Claim 1 depends not only on individual components but also on their stated relationships.
+
+The principal relationships are:
+
+1. Both semiconductor dies are attached to the common metallic pad.
+2. The first die is electrically connected to the first lead set.
+3. The second die is electrically connected to the second lead set.
+4. The two semiconductor dies are electrically connected to each other.
+5. The first die controls switching of transistors in the second die.
+6. The heat spreader is attached to the second die through electrically insulating material.
+7. The heat spreader includes an exposed pad and a protrusion extending from that pad.
+8. Mold compound covers specified portions of the package components.
+
+These relationships collectively define the claimed package arrangement.
+
+### 70.4 Distinction Between Structural and Functional Limitations
+
+The claim contains both structural and functional limitations.
+
+**Structural limitations include:**
+
+- Metallic pad and lead sets.
+- First and second semiconductor dies.
+- Heat spreader and electrically insulating material.
+- Exposed pad and protrusion.
+- Mold compound.
+
+**Functional limitations include:**
+
+- Electrical connections between the dies and their respective lead sets.
+- Electrical interconnection between the two dies.
+- Switching control performed by the first die over transistors in the second die.
+
+A complete technical interpretation should consider both categories together rather than evaluating each component independently.
+
+### 70.5 Terminology and Interpretation Cautions
+
+The following points should be considered during claim analysis:
+
+1. The terms first die and second die should be interpreted according to the relationships expressly stated in Claim 1.
+2. The control and power-stage terminology should be correlated with the detailed description and relevant figures.
+3. Electrical insulation should not automatically be interpreted as complete thermal insulation.
+4. The term heat spreader describes a thermal-management structure, but its actual performance depends on material properties and physical configuration.
+5. The exposed pad and protrusion should be considered together as part of the claimed heat-spreader geometry.
+6. The scope of mold-compound coverage should follow the actual claim language rather than assumptions about complete encapsulation.
+
+### 70.6 Technical Evidence Verification
+
+The terminology and relationships should be verified against the following patent materials:
+
+- Claim 1 – Exact claim terminology and component relationships.
+- FIGS. 1A–1E – Package structure and component arrangement.
+- FIG. 2 – Functional relationship between the control die and power-stage die.
+- FIGS. 5A–5C – Relevant package assembly and manufacturing disclosures.
+- Detailed Description – Heat-spreader structure and electrically insulating material.
+
+The original patent drawings and description should be consulted whenever a technical interpretation depends on component positioning or reference numerals.
+
+### 70.7 Key Technical Findings
+
+1. Claim 1 combines structural package limitations with electrical and functional relationships.
+2. The common metallic pad provides a shared mounting structure for both semiconductor dies.
+3. The switching-control relationship is an important functional limitation.
+4. The heat-spreader attachment through electrically insulating material defines a distinct thermal-management interface.
+5. The exposed pad and protrusion provide additional structural limitations.
+6. Mold-compound coverage forms part of the overall claimed package configuration.
+
+### 70.8 Scope and Limitation
+
+This section provides a preliminary engineering interpretation of the terminology and relationships recited in Claim 1 of US11923281B2.
+
+The interpretations should be read alongside the original claim language, drawings, and detailed description.
+
+This analysis does not independently establish novelty, inventive step, anticipation, obviousness, infringement, or patent validity.
+
+Formal legal claim construction requires consideration of the complete patent record and applicable legal standards.
