@@ -5770,3 +5770,74 @@ The interpretations should be read alongside the original claim language, drawin
 This analysis does not independently establish novelty, inventive step, anticipation, obviousness, infringement, or patent validity.
 
 Formal legal claim construction requires consideration of the complete patent record and applicable legal standards.
+
+## 71. Technical Relationship and Component Interaction Analysis
+
+### 71.1 Objective
+
+This section examines the interaction between the major components recited in Claim 1 of US11923281B2.
+
+The objective is to understand how the electrical, mechanical, functional, and thermal relationships collectively define the semiconductor package architecture.
+
+### 71.2 Mechanical Interaction Between Components
+
+The two semiconductor dies are attached to a common metallic pad.
+
+This arrangement establishes a shared mechanical mounting structure within the semiconductor package.
+
+The heat spreader is separately attached to the second semiconductor die through electrically insulating material.
+
+The mold compound covers specified portions of the package components and forms part of the overall encapsulated package structure.
+
+### 71.3 Electrical Interaction Between Components
+
+The first semiconductor die is electrically connected to the first set of leads, while the second semiconductor die is electrically connected to the second set of leads.
+
+An electrical connection is also established between the two semiconductor dies.
+
+These connections provide the electrical interfaces required by the claimed package configuration.
+
+### 71.4 Functional Interaction Between the Semiconductor Dies
+
+The first semiconductor die performs the claimed switching-control function over transistors in the second semiconductor die.
+
+This relationship is important because it defines the functional interaction between the two dies rather than merely identifying their physical presence.
+
+The detailed description and FIG. 2 should be consulted to understand the disclosed control and power-stage implementation.
+
+### 71.5 Thermal Interaction and Electrical Isolation
+
+The heat spreader is attached to the second semiconductor die through electrically insulating material.
+
+This arrangement combines a thermal-management interface with an electrical-isolation requirement.
+
+The electrically insulating material should not automatically be interpreted as preventing heat transfer. Its thermal characteristics depend on the selected material and physical configuration.
+
+### 71.6 Interaction Summary
+
+| Component Relationship | Interaction Type | Technical Significance |
+|---|---|---|
+| Dies and metallic pad | Mechanical | Common mounting arrangement |
+| Dies and lead sets | Electrical | Separate electrical interfaces |
+| First die and second die | Electrical and functional | Interconnection and switching control |
+| Second die and heat spreader | Thermal and electrical isolation | Heat-spreader attachment through insulating material |
+| Heat spreader and exposed pad | Structural | Defines heat-spreader geometry |
+| Package components and mold compound | Structural | Specified encapsulation coverage |
+
+### 71.7 Key Technical Findings
+
+1. The package architecture integrates mechanical mounting, electrical connectivity, and thermal management.
+2. The two dies have distinct lead connections and an electrical interconnection.
+3. The first die provides switching control for transistors in the second die.
+4. The heat-spreader interface introduces an electrically insulating material between the second die and heat spreader.
+5. The claimed component relationships should be evaluated as a combined arrangement.
+
+### 71.8 Scope and Limitation
+
+This section provides a preliminary engineering interpretation of the component interactions recited in Claim 1 of US11923281B2.
+
+The discussion does not establish measured thermal performance, electrical efficiency, switching improvement, or reliability outcomes.
+
+Any experimental conclusion would require appropriate design data, material specifications, operating conditions, and validation.
+
+This analysis does not independently establish novelty, inventive step, anticipation, obviousness, infringement, or patent validity.
