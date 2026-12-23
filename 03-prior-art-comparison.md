@@ -6042,3 +6042,100 @@ The proposed verification methods are engineering recommendations and are not ne
 A quantitative risk assessment would require material specifications, operating conditions, design tolerances, failure data, and experimental validation.
 
 This section does not independently establish product reliability, patent validity, novelty, inventive step, anticipation, obviousness, or infringement.
+
+## 74. Patent Disclosure vs Engineering Interpretation Analysis
+
+### 74.1 Objective
+
+This section distinguishes between information expressly disclosed in US11923281B2 and engineering interpretations derived from the disclosed semiconductor package architecture.
+
+The purpose is to maintain evidence traceability and avoid presenting analytical assumptions as facts expressly established by the patent.
+
+### 74.2 Expressly Disclosed Patent Features
+
+The following features are recited in Claim 1 or described in the patent specification:
+
+1. A metallic pad supporting attachment of the first and second semiconductor dies.
+2. Separate sets of leads electrically connected to the respective semiconductor dies.
+3. An electrical connection between the first and second semiconductor dies.
+4. A switching-control relationship in which the first die controls switching of transistors in the second die.
+5. A heat spreader attached to the second die through electrically insulating material.
+6. An exposed pad and a protrusion extending from the exposed pad as parts of the heat spreader.
+7. Mold compound covering specified portions of the package components.
+
+These features should be verified against the original claim language, drawings, and detailed description.
+
+### 74.3 Engineering Interpretations Derived from the Disclosure
+
+The following observations represent engineering interpretations rather than additional express claim limitations:
+
+| Patent Disclosure | Engineering Interpretation | Verification Required |
+|---|---|---|
+| Common metallic-pad mounting | Shared mechanical mounting arrangement | Package drawing and dimensional inspection |
+| Electrical interconnection between dies | Electrical communication between semiconductor components | Circuit and interconnection analysis |
+| Switching-control relationship | Functional coordination between the dies | Functional and switching analysis |
+| Insulating material at heat-spreader interface | Electrical isolation with associated thermal-interface considerations | Dielectric and thermal characterization |
+| Exposed pad and protrusion | Defined heat-spreader geometry | Drawing and dimensional verification |
+| Mold-compound coverage | Encapsulated package structure | Cross-sectional or imaging inspection |
+
+### 74.4 Distinction Between Claim Limitations and Specification Details
+
+Claim limitations should be interpreted using the actual wording of the relevant claim.
+
+Specification details and figure descriptions may provide additional technical context, but they should not automatically be treated as independent limitations of Claim 1.
+
+For example, reference numerals and implementation details in the drawings help identify components and their disclosed arrangements. They should be correlated with the claim language before being used in a claim comparison.
+
+### 74.5 Distinction Between Disclosed Features and Proposed Tests
+
+The following distinction is important:
+
+**Disclosed information:**
+
+- Package components and their stated relationships.
+- Electrical and switching-control connections.
+- Heat-spreader and insulating-material arrangement.
+- Specified mold-compound coverage.
+
+**Proposed engineering verification:**
+
+- Electrical continuity testing.
+- Switching waveform analysis.
+- Thermal characterization.
+- Dielectric-strength testing.
+- Mechanical and reliability evaluation.
+
+The proposed verification activities are analytical recommendations and should not be represented as experiments performed or results reported in the patent unless supporting evidence is identified.
+
+### 74.6 Evidence Traceability Framework
+
+A reliable technical analysis should connect each observation to an identifiable source.
+
+| Evidence Category | Primary Source | Purpose |
+|---|---|---|
+| Claim terminology | Claim 1 | Identify express limitations |
+| Component arrangement | FIGS. 1A–1E | Understand package structure |
+| Functional interaction | FIG. 2 | Review the control-die and power-stage-die relationship |
+| Manufacturing disclosure | FIGS. 5A–5C | Understand disclosed assembly operations |
+| Material and interface details | Detailed Description | Review heat-spreader and insulating-material disclosure |
+
+The original patent document should be consulted to confirm the exact passage, figure, and reference numeral supporting each observation.
+
+### 74.7 Key Technical Findings
+
+1. Claim 1 expressly defines both structural components and functional relationships.
+2. Engineering interpretations should remain distinguishable from the original claim limitations.
+3. Specification and drawing details provide technical context for understanding the claimed arrangement.
+4. Proposed verification methods should not be confused with tests actually disclosed or performed.
+5. Evidence traceability improves the transparency and reproducibility of the technical analysis.
+6. Conclusions should remain limited to the evidence examined.
+
+### 74.8 Scope and Limitation
+
+This section provides a preliminary technical distinction between patent disclosures and engineering interpretations based on US11923281B2.
+
+It does not replace formal claim construction or a complete review of the patent record.
+
+No additional claim limitation, experimental result, performance improvement, or legal conclusion is established by this analysis.
+
+A complete patentability or infringement assessment requires full-document review, appropriate claim interpretation, examination of relevant prior-art materials, and application of applicable legal standards.
