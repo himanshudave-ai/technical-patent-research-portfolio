@@ -6139,3 +6139,91 @@ It does not replace formal claim construction or a complete review of the patent
 No additional claim limitation, experimental result, performance improvement, or legal conclusion is established by this analysis.
 
 A complete patentability or infringement assessment requires full-document review, appropriate claim interpretation, examination of relevant prior-art materials, and application of applicable legal standards.
+
+## 75. Comparative Technical Analysis of Target Patent and Prior Art
+
+### 75.1 Objective
+
+This section provides a structured technical comparison between the target patent US11923281B2 and the earlier reference US20160005675A1.
+
+The comparison focuses on semiconductor mounting architecture, electrical interconnection, thermal-management structures, electrical isolation, and package integration.
+
+The analysis is limited to the examined claim language and identified specification disclosures.
+
+### 75.2 Overview of the Two Patent Architectures
+
+**Target Patent – US11923281B2**
+
+The target patent discloses a semiconductor package incorporating a metallic pad, semiconductor dies, electrical interconnections, an electrically isolated heat spreader, and mold compound.
+
+Its disclosed architecture includes a heat spreader positioned over an active side of a semiconductor die, with electrically insulating material at the interface.
+
+**Earlier Reference – US20160005675A1**
+
+The earlier reference discloses a double-sided cooling chip package involving first and second heat sinks, two electronic chips, and an interfacing substrate positioned between the chips.
+
+The substrate provides electrical interconnection functionality, while the two heat sinks provide cooling structures on opposite sides of the chip arrangement.
+
+### 75.3 Element-by-Element Technical Comparison
+
+| Technical Feature | Target Patent US11923281B2 | Earlier Reference US20160005675A1 |
+|---|---|---|
+| Semiconductor components | First and second semiconductor dies | First and second electronic chips |
+| Mounting arrangement | Both dies attached to a common metallic pad | Chips arranged with an interfacing substrate between them |
+| Thermal structures | Heat spreader attached to the second die through insulating material | First and second heat sinks |
+| Electrical interconnection | Electrical connection between the two dies | Electrical connection through interfacing-substrate circuitry |
+| Functional relationship | First die controls switching of transistors in second die | Equivalent switching-control relationship not established in examined Claim 1 |
+| Electrical isolation | Insulating material at die-to-heat-spreader interface | Dielectric core disclosed within the interfacing substrate |
+| Encapsulation | Mold compound coverage expressly recited in Claim 1 | Encapsulation disclosed in dependent Claim 4 |
+| Heat-spreader geometry | Exposed pad and protrusion expressly recited in Claim 1 | Corresponding arrangement not established in examined Claim 1 |
+
+### 75.4 Comparison of Thermal-Management Architecture
+
+The target patent uses a heat spreader attached to the second semiconductor die through electrically insulating material.
+
+The earlier reference describes two heat sinks positioned on opposite sides of the chip arrangement.
+
+Although both documents address semiconductor cooling, their disclosed thermal structures and component relationships are different.
+
+The insulating material in the target patent is positioned at the die-to-heat-spreader interface, whereas the dielectric core in the earlier reference forms part of the interfacing substrate.
+
+These two structures should not be treated as technically identical merely because both involve electrically insulating materials.
+
+### 75.5 Comparison of Electrical Architecture
+
+The target patent expressly identifies electrical connections between the two dies and their respective lead sets.
+
+It also specifies a switching-control relationship in which the first die controls switching of transistors in the second die.
+
+The earlier reference describes electrical connections through conductive layers of the interfacing substrate.
+
+The examined Claim 1 of the earlier reference does not establish an equivalent switching-control relationship between its two chips.
+
+This distinction should be assessed using the complete claims and specification of both documents.
+
+### 75.6 Comparison of Package Integration
+
+The target patent integrates the metallic pad, semiconductor dies, heat spreader, insulating material, and mold compound within its disclosed package architecture.
+
+The earlier reference uses two heat sinks and an interfacing substrate to support its double-sided cooling arrangement.
+
+Encapsulation is disclosed in the earlier reference's dependent Claim 4, whereas mold-compound coverage is expressly recited in the examined Claim 1 of the target patent.
+
+### 75.7 Preliminary Comparative Findings
+
+1. Both documents concern semiconductor packages incorporating multiple electronic components and thermal-management structures.
+2. Their chip-mounting arrangements differ in the examined claims.
+3. The target patent expressly recites a switching-control relationship between the two dies.
+4. The target patent's heat-spreader attachment and electrically insulating interface differ structurally from the two-heat-sink arrangement in the earlier reference.
+5. The dielectric substrate core in the earlier reference should not automatically be equated with the target patent's die-to-heat-spreader insulating interface.
+6. The documents should be evaluated based on the complete combination of their respective claim limitations and component relationships.
+
+### 75.8 Scope and Limitation
+
+This section provides a preliminary technical comparison between US11923281B2 and US20160005675A1.
+
+A feature not expressly recited in an examined claim should not automatically be considered absent from the complete patent disclosure.
+
+The identified similarities and differences do not independently establish anticipation, novelty, inventive step, obviousness, infringement, or patent validity.
+
+A formal patentability assessment requires complete claim construction, examination of relevant patent records, priority-date verification, and consideration of all potentially material prior-art references.
