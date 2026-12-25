@@ -6227,3 +6227,77 @@ A feature not expressly recited in an examined claim should not automatically be
 The identified similarities and differences do not independently establish anticipation, novelty, inventive step, obviousness, infringement, or patent validity.
 
 A formal patentability assessment requires complete claim construction, examination of relevant patent records, priority-date verification, and consideration of all potentially material prior-art references.
+
+## 76. Technical Terminology and Component Interpretation
+
+### 76.1 Purpose
+
+This section defines important technical terms and component relationships used in the analysis of US11923281B2 and US20160005675A1.
+
+The purpose is to maintain consistent terminology when interpreting semiconductor package structures, electrical connections, and thermal-management arrangements.
+
+### 76.2 Semiconductor Package
+
+A semiconductor package is an assembly that supports, protects, and electrically connects one or more semiconductor dies.
+
+In the target patent, the package includes semiconductor dies, a metallic pad, electrical leads, a heat spreader, electrically insulating material, and mold compound.
+
+### 76.3 Semiconductor Die
+
+A semiconductor die is an individual semiconductor chip containing integrated electronic circuitry.
+
+In the target patent, the first and second dies have distinct electrical and functional relationships, including the switching-control relationship recited in Claim 1.
+
+### 76.4 Metallic Pad
+
+A metallic pad is a conductive metal structure that provides a mounting and potentially thermal-conduction interface within a semiconductor package.
+
+In the target patent, both semiconductor dies are attached to the common metallic pad.
+
+### 76.5 Heat Spreader
+
+A heat spreader is a thermal-management component designed to distribute heat from a semiconductor device over a larger area.
+
+The target patent describes a heat spreader having an exposed pad and a protrusion, with an attachment relationship to the second die through electrically insulating material.
+
+### 76.6 Electrically Insulating Material
+
+Electrically insulating material is a material that provides electrical separation between conductive structures under specified operating conditions.
+
+In the target patent, this material is positioned at the interface between the second semiconductor die and the heat spreader.
+
+Its electrical-isolation function should be distinguished from its possible contribution to thermal transfer.
+
+### 76.7 Interfacing Substrate
+
+An interfacing substrate is a supporting structure that provides electrical interconnection between electronic components.
+
+In the earlier reference, the interfacing substrate is positioned between the first and second electronic chips and includes conductive circuitry.
+
+### 76.8 Dielectric Core
+
+A dielectric core is an electrically insulating layer or material within a substrate structure.
+
+The earlier reference describes a dielectric core within its interfacing substrate. This structure is distinct in location and relationship from the target patent's die-to-heat-spreader insulating interface.
+
+### 76.9 Mold Compound and Encapsulation
+
+Mold compound is a packaging material used to cover and protect specified portions of semiconductor package components.
+
+The target patent expressly recites mold-compound coverage in Claim 1. The earlier reference also describes encapsulation in its dependent claims and specification.
+
+### 76.10 Switching-Control Relationship
+
+A switching-control relationship describes a functional arrangement in which a control circuit or semiconductor die controls switching operation in another semiconductor component.
+
+The target patent expressly recites the first die controlling switching of transistors in the second die.
+
+This relationship is an important functional limitation and should be analyzed separately from physical mounting and thermal connections.
+
+### 76.11 Scope and Limitation
+
+The definitions in this section are technical explanations intended to support consistent interpretation of the examined patent documents.
+
+They do not replace the original patent terminology, formal claim construction, or the complete technical disclosure.
+
+No additional claim limitation or legal conclusion is introduced by these definitions.
