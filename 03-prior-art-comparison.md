@@ -6301,3 +6301,61 @@ The definitions in this section are technical explanations intended to support c
 They do not replace the original patent terminology, formal claim construction, or the complete technical disclosure.
 
 No additional claim limitation or legal conclusion is introduced by these definitions.
+
+## 77. Evidence Traceability and Source Hierarchy
+
+### 77.1 Purpose
+
+Evidence traceability establishes a clear connection between each technical observation and the original patent disclosure supporting it.
+
+It helps ensure that claim interpretations, component relationships, and engineering conclusions can be independently reviewed.
+
+### 77.2 Source Hierarchy
+
+The following source hierarchy should be followed during technical patent analysis:
+
+1. **Patent Claims:** Primary source for identifying expressly claimed limitations and relationships.
+2. **Detailed Description:** Provides technical explanations of components, functions, and embodiments.
+3. **Patent Figures:** Helps verify component arrangement, reference numerals, and physical relationships.
+4. **Dependent Claims:** Provides additional limitations that narrow or further describe the claimed subject matter.
+5. **External Technical References:** May provide engineering context but should not be treated as part of the patent disclosure.
+
+### 77.3 Evidence Traceability Matrix
+
+| Technical Observation | Primary Evidence | Verification Focus |
+|---|---|---|
+| Two dies attached to a common metallic pad | Target Claim 1; relevant package figures | Die mounting arrangement |
+| Electrical connections between dies and lead sets | Target Claim 1; package figures | Electrical connectivity |
+| Switching-control relationship | Target Claim 1; FIG. 2 and description | Functional relationship |
+| Heat spreader attached through insulating material | Target Claim 1; relevant figures and description | Die-to-heat-spreader interface |
+| Exposed pad and protrusion | Target Claim 1; heat-spreader figures | Heat-spreader geometry |
+| Mold compound coverage | Target Claim 1; package figures | Encapsulation arrangement |
+| Interfacing substrate and dielectric core | Earlier reference Claim 1 and description | Substrate structure and electrical interconnection |
+
+### 77.4 Evidence Verification Procedure
+
+Each technical observation should be checked through the following procedure:
+
+1. Identify the relevant claim limitation or technical statement.
+2. Locate the corresponding description passage or figure.
+3. Verify the component reference numerals.
+4. Confirm that the cited evidence supports the stated relationship.
+5. Record any ambiguity, missing detail, or interpretive limitation.
+6. Avoid presenting an engineering inference as an expressly disclosed patent fact.
+
+### 77.5 Evidence Classification
+
+For consistency, observations should be classified as:
+
+- **Expressly Disclosed:** Directly stated in a claim or specification.
+- **Figure-Supported:** Supported by the arrangement shown in a patent figure.
+- **Interpretive:** An engineering explanation derived from disclosed information.
+- **Not Established in Examined Evidence:** The examined material does not establish the particular feature or relationship.
+
+### 77.6 Scope and Limitation
+
+This traceability framework supports the reproducibility and transparency of the technical analysis.
+
+A cited figure or description passage should not be interpreted as automatically establishing a claim limitation unless the relevant claim language and applicable interpretation support that conclusion.
+
+This section does not independently establish novelty, inventive step, anticipation, infringement, or patent validity.
