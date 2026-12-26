@@ -6359,3 +6359,73 @@ This traceability framework supports the reproducibility and transparency of the
 A cited figure or description passage should not be interpreted as automatically establishing a claim limitation unless the relevant claim language and applicable interpretation support that conclusion.
 
 This section does not independently establish novelty, inventive step, anticipation, infringement, or patent validity.
+
+## 78. Claim Limitation Mapping and Quality-Control Checklist
+
+### 78.1 Purpose
+
+Claim limitation mapping is a structured process for breaking an independent patent claim into individual technical elements and verifying each element against the relevant patent disclosure.
+
+The purpose of this section is to improve consistency, accuracy, and completeness in technical claim analysis.
+
+### 78.2 Claim Decomposition
+
+Before conducting a comparison, the claim should be divided into identifiable limitations.
+
+For US11923281B2 Claim 1, the mapping exercise should consider:
+
+1. Metallic pad and first set of leads.
+2. Second set of leads.
+3. First and second semiconductor dies attached to the metallic pad.
+4. Electrical connection of each die to its respective lead set.
+5. Electrical connection between the two dies.
+6. Switching control provided by the first die for transistors in the second die.
+7. Heat spreader attached to the second die through electrically insulating material.
+8. Exposed pad and protrusion of the heat spreader.
+9. Mold compound covering specified portions of the package components.
+
+### 78.3 Mapping Quality-Control Checklist
+
+| Checkpoint | Verification Question |
+|---|---|
+| Claim completeness | Has every claim limitation been identified? |
+| Exact wording | Does the analysis preserve the original claim language? |
+| Component identity | Are the components correctly identified? |
+| Reference numerals | Do the cited numerals match the original figures? |
+| Electrical relationships | Are all required electrical connections verified? |
+| Functional relationships | Is the switching-control relationship accurately interpreted? |
+| Thermal interface | Is the insulating material positioned correctly in the analysis? |
+| Structural relationships | Are mounting and attachment relationships distinguished? |
+| Evidence support | Does each mapping have a reliable source? |
+| Interpretation | Are inferences clearly distinguished from express disclosures? |
+
+### 78.4 Common Mapping Errors
+
+The following errors should be avoided during technical patent analysis:
+
+1. Combining multiple claim limitations into one unsupported observation.
+2. Treating similar component names as proof of identical structures.
+3. Confusing physical attachment with electrical connection.
+4. Equating a dielectric substrate core with a separate die-to-heat-spreader insulating interface.
+5. Assuming that a feature not recited in an examined claim is absent from the complete patent disclosure.
+6. Treating an engineering interpretation as express claim language.
+7. Drawing a legal conclusion from an incomplete technical comparison.
+
+### 78.5 Review and Validation Process
+
+A completed claim mapping should undergo the following review:
+
+- Compare every mapped element against the original claim.
+- Recheck relevant description passages and patent figures.
+- Verify component reference numerals.
+- Review the accuracy of electrical, mechanical, and thermal relationships.
+- Record unresolved questions and evidence limitations.
+- Revise unsupported or ambiguous statements before finalizing the analysis.
+
+### 78.6 Scope and Limitation
+
+This checklist is a technical quality-control framework for improving claim mapping accuracy.
+
+It does not replace formal claim construction, a complete prior-art search, or legal analysis.
+
+Completion of this checklist does not independently establish novelty, inventive step, anticipation, infringement, or patent validity.
