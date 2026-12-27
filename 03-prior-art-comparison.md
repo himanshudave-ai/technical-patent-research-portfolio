@@ -6429,3 +6429,81 @@ This checklist is a technical quality-control framework for improving claim mapp
 It does not replace formal claim construction, a complete prior-art search, or legal analysis.
 
 Completion of this checklist does not independently establish novelty, inventive step, anticipation, infringement, or patent validity.
+
+## 79. Technical Comparison of Semiconductor Package Architectures
+
+### 79.1 Purpose
+
+This section provides a structural and functional comparison of the semiconductor package architectures disclosed in US11923281B2 and US20160005675A1.
+
+The comparison focuses on component arrangement and disclosed relationships rather than assuming that similarly named components perform identical functions.
+
+### 79.2 Target Patent Architecture – US11923281B2
+
+The target patent describes a semiconductor package containing two semiconductor dies mounted on a common metallic pad.
+
+The architecture includes:
+
+1. A first semiconductor die and a second semiconductor die attached to the metallic pad.
+2. Separate lead connections for the respective dies.
+3. An electrical connection between the two dies.
+4. A switching-control relationship in which the first die controls transistors in the second die.
+5. A heat spreader attached to the second die through electrically insulating material.
+6. An exposed pad and protrusion forming part of the heat-spreader structure.
+7. Mold compound covering specified portions of the package components.
+
+### 79.3 Earlier Reference Architecture – US20160005675A1
+
+The earlier reference describes a double-sided cooling package with a stacked chip arrangement.
+
+Its disclosed architecture includes:
+
+1. A first electronic chip attached to a first heat sink.
+2. An interfacing substrate arranged between the first and second electronic chips.
+3. Conductive circuitry on at least one main surface of the interfacing substrate.
+4. A second electronic chip attached to the substrate.
+5. A second heat sink associated with the second electronic chip.
+6. Electrical interconnection through the interfacing substrate circuitry.
+7. Encapsulation of electronic components as described in the patent disclosure.
+
+### 79.4 Structural Comparison Matrix
+
+| Design Parameter | Target Patent – US11923281B2 | Earlier Reference – US20160005675A1 |
+|---|---|---|
+| Die arrangement | Two dies mounted on a common metallic pad | Two chips arranged with an interfacing substrate between them |
+| Mounting structure | Common metallic pad | Separate first and second heat sinks |
+| Electrical interconnection | Die-to-die and die-to-lead connections | Interfacing substrate circuitry and associated connections |
+| Functional relationship | Express switching-control relationship between dies | Comparable switching-control relationship not established in examined Claim 1 |
+| Thermal structure | Heat spreader attached to second die through insulating material | Two heat sinks associated with respective chips |
+| Insulating structure | Die-to-heat-spreader insulating interface | Dielectric core within the interfacing substrate |
+| Package protection | Mold compound expressly recited in Claim 1 | Encapsulation described in dependent claims and specification |
+
+### 79.5 Engineering Interpretation
+
+The two documents disclose semiconductor package architectures involving multiple semiconductor components, electrical interconnections, and thermal-management structures.
+
+However, their component arrangements and disclosed relationships differ.
+
+The target patent combines a common metallic-pad mounting arrangement with a separate heat-spreader interface and an expressly recited switching-control relationship.
+
+The earlier reference focuses on a stacked chip arrangement with an interfacing substrate positioned between the chips and separate heat sinks associated with the respective chips.
+
+These differences should be assessed through the complete combination of relevant claim limitations and supporting disclosure.
+
+### 79.6 Important Structural Distinction
+
+The dielectric core in the earlier reference is part of the interfacing substrate.
+
+The electrically insulating material in the target patent is positioned between the second semiconductor die and the heat spreader.
+
+These structures differ in their disclosed locations and relationships. They should not be treated as identical merely because both provide electrical insulation.
+
+### 79.7 Scope and Limitation
+
+This comparison is based on the examined patent claims and identified specification disclosures.
+
+A feature not expressly recited in an examined independent claim should not automatically be considered absent from the complete patent disclosure.
+
+The comparison does not independently establish anticipation, novelty, inventive step, obviousness, infringement, or patent validity.
+
+A complete assessment requires full-document review, appropriate claim interpretation, and examination of all potentially relevant prior-art references.
