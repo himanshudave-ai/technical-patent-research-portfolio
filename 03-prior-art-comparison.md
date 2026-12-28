@@ -2704,7 +2704,7 @@ Continuation Claim 1:
 Recites mold compound covering portions of both semiconductor dies, metallic pad, and heat spreader.
 
 Observation:
-Both claims include mold compound, but the specified component coverage differs.
+Both claims recite mold compound, but the expressly identified component coverage differs. The parent claim refers to the semiconductor die and wire bond, with partial coverage of the metallic pad and heat spreader. The continuation claim expressly identifies portions of both semiconductor dies, the metallic pad, and the heat spreader. This is a difference in the stated claim limitations and should be assessed in the context of each claim as a whole.
 
 ### 41.7 Consolidated Claim Comparison Matrix
 
@@ -2737,7 +2737,7 @@ Both records identify 30 December 2019 as the priority date, and the patent reco
 
 The present comparison does not independently verify whether every limitation of Claim 1 of US11923281B2 is supported by the original disclosure of US16/840,407. In particular, the two-die configuration, die-to-die electrical connection, and switching-control relationship should be checked against the parent application's original specification, drawings, and prosecution record before drawing any conclusion about the effective priority date of the continuation claim.
 
-Any legal assessment concerning prior-art effect, effective filing dates, priority entitlement, or claim validity requires a separate review of the complete prosecution records and applicable patent law.
+Any legal assessment concerning prior-art effect, effective Ok filing dates, priority entitlement, or claim validity requires a separate review of the complete prosecution records and applicable patent law.
 
 This section presents a preliminary patent-family and claim-structure analysis. It does not establish novelty, inventive step, anticipation, infringement, or any final legal conclusion.
 
