@@ -6614,3 +6614,84 @@ The identified trade-offs are analytical considerations and are not necessarily 
 No quantitative conclusion regarding thermal performance, electrical efficiency, reliability, manufacturing cost, or commercial superiority is established.
 
 This analysis does not independently establish novelty, inventive step, anticipation, obviousness, infringement, or patent validity.
+
+## 81. Embodiment-to-Claim Support Analysis
+
+### 81.1 Purpose
+
+Embodiment-to-claim support analysis examines how the technical implementations described in a patent specification relate to the limitations expressed in its claims.
+
+A patent may describe multiple embodiments, optional configurations, alternative materials, and manufacturing variations.
+
+The analysis should distinguish between features required by a claim and additional implementation details disclosed only in particular embodiments.
+
+### 81.2 Claim Limitation and Embodiment Relationship
+
+For US11923281B2, the analysis should examine the relationship between the selected Claim 1 limitations and the corresponding technical implementations described in the specification.
+
+| Claim Feature | Specification Material to Examine | Technical Support Question |
+|---|---|---|
+| Metallic pad and leads | Package construction description and relevant figures | How are the conductive package structures arranged? |
+| Semiconductor die attachment | Die mounting embodiments | How is the die mechanically attached to the package structure? |
+| Electrical interconnections | Bond-pad and wire-bond descriptions | How are the electrical paths implemented? |
+| Heat spreader arrangement | Heat-spreader embodiments | How is the heat spreader positioned relative to the die? |
+| Electrically insulating material | Insulating-interface description | What material and interface arrangements are disclosed? |
+| Exposed pad and protrusion | Heat-spreader structural figures | How are the identified geometric features implemented? |
+| Mold compound coverage | Encapsulation description | Which package portions are covered or left exposed? |
+
+### 81.3 Embodiment-Level Technical Support
+
+The specification should be examined to identify:
+
+1. The principal package embodiment associated with the selected claim.
+2. Alternative component arrangements described in the specification.
+3. Optional materials and interface configurations.
+4. Manufacturing variations that produce the disclosed package structure.
+5. Technical relationships that remain consistent across the described embodiments.
+6. Features that are specific to an individual embodiment.
+
+An optional embodiment detail should not automatically be treated as a mandatory limitation of the independent claim.
+
+### 81.4 Distinguishing Claimed Features from Implementation Details
+
+The following distinctions are important:
+
+| Category | Interpretation |
+|---|---|
+| Express claim limitation | A feature or relationship stated in the claim |
+| Specification implementation | A disclosed way of implementing a claimed feature |
+| Optional embodiment detail | An implementation choice that may not be required by the claim |
+| Alternative embodiment | A different disclosed implementation |
+| Engineering inference | A technical interpretation derived from the disclosure |
+
+This classification helps prevent an embodiment-specific detail from being incorrectly introduced into the claim analysis.
+
+### 81.5 Support Assessment Matrix
+
+Each claim limitation can be examined using the following analytical categories:
+
+| Assessment Category | Meaning |
+|---|---|
+| Directly described | The specification expressly describes the feature |
+| Figure illustrated | A relevant figure depicts the feature or arrangement |
+| Described through an embodiment | The feature is explained as part of a particular implementation |
+| Alternative implementation | The specification describes another way to implement the feature |
+| Requires further examination | The available passage does not sufficiently resolve the technical relationship |
+
+These categories describe the state of the technical review and do not constitute legal conclusions about claim support.
+
+### 81.6 Technical Implications
+
+Embodiment-level analysis helps identify whether a claimed structural relationship is explained through a concrete package implementation.
+
+It can also reveal differences between the general claim language and the specific implementation details used in the specification.
+
+Such differences are important when interpreting component positioning, attachment interfaces, material selection, and manufacturing arrangements.
+
+### 81.7 Scope and Limitation
+
+This section provides a technical framework for examining the relationship between claim limitations and disclosed embodiments.
+
+It does not independently determine written-description sufficiency, enablement, claim validity, or the legal scope of patent protection.
+
+Any formal legal assessment requires review of the complete patent record and application of the relevant patent-law standards.
