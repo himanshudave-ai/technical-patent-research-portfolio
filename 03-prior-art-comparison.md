@@ -4087,7 +4087,7 @@ The purpose is to improve the transparency, accuracy, and reproducibility of the
 | 4 | Separate electrical connections to respective lead sets | Claim 1 – respective lead connections | FIGS. 1A–1E; wire bonds and leads |
 | 5 | Electrical connection between the two dies | Claim 1 – first die electrically connected to second die | FIG. 2; inter-die control connection |
 | 6 | Switching-control relationship | Claim 1 – first die controls switching of transistors in second die | US20220238424A1; FIG. 2; control die 50; semiconductor die 40; power-stage gate wire bonds 39 |
-| 7 | Heat spreader attached through electrically insulating material | Claim 1 – heat spreader attached to second die via insulating material | US20220238424A1, paragraphs [0034]–[0036]; FIGS. 1A–1E; heat spreader 80; insulating material 98; gap 72 |        
+| 7 | Heat spreader thermally coupled to second die through electrically insulating material | Claim 1 – heat spreader over second die with insulating material in the gap | US20220238424A1, paragraphs [0034]–[0036]; FIG. 1E; heat spreader 80; contact pad 82; insulating material 98; gap 72 |        
 | 8 | Exposed pad and protrusion | Claim 1 – heat spreader includes exposed pad and protrusion | US20220238424A1, paragraph [0033]; FIGS. 1A–1E; heat spreader 80; exposed pad 85; protrusion 83; contact pad 82 |               
 | 9 | Mold compound covering specified package portions | Claim 1 – mold compound covers portions of the dies, metallic pad, and heat spreader | US20220238424A1, paragraph [0041]; FIGS. 1A–1E; mold compound 70 |
 | 10 | Manufacturing arrangement | Not an additional limitation of Claim 1 | FIGS. 4A–4B, FIGS. 5A–5D and FIG. 6 |
