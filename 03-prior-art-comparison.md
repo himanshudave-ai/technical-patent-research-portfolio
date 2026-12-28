@@ -288,7 +288,7 @@ To understand the manufacturing sequence disclosed in US11923281B2, with referen
 |---|---|---|---|
 | 1 | Mounting semiconductor dies 40 and 50 on leadframe pads 22 | FIG. 5A | 402 |
 | 2 | Forming wire bonds between dies and leads | FIG. 5A | 404 |
-| 3 | Positioning electrically insulating material 98 near the active side of die 40 | FIG. 5B | 406 |
+| 3 | Placing electrically insulating material 98 between the active side of die 40 and the heat spreader contact pad 82 | FIG. 5B | 406 |
 | 4 | Aligning heat spreader strip 380 with leadframe strip 320 | FIG. 5B | 408 |
 | 5 | Covering dies and wire bonds with mold compound 70 | FIG. 5C | 410 |
 | 6 | Separating individual packages from the interconnected array | FIG. 5D | 412 |
