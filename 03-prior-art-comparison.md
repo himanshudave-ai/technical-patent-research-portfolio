@@ -263,7 +263,7 @@ The patent identifies the following possible materials:
 
 ### Technical Observation
 
-The design aims to achieve heat dissipation while maintaining electrical isolation. The gap between the active surface of semiconductor die 40 and contact pad 82 supports the required clearance and thermal coupling arrangement.
+The design aims to achieve heat dissipation while maintaining electrical isolation. Gap 72 maintains clearance between the active surface of semiconductor die 40 and contact pad 82, while electrically insulating material 98 provides electrical isolation and thermal coupling between the die and heat spreader 80.
 
 ### Evidence References
 
