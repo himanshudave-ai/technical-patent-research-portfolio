@@ -215,7 +215,7 @@ To identify supporting technical disclosures in the Detailed Description and dra
 | 6 | First semiconductor die controls switching of transistors in second semiconductor die | Detailed Description, FIG. 2 | 50, 40, 39 | Explicitly described functionally |
 | 7 | Heat spreader attached to second semiconductor die through electrically insulating material | Detailed Description, FIGS. 1C and 1E | 80, 40, 98 | Explicitly described |
 | 8 | Heat spreader includes exposed pad and protrusion | Detailed Description, FIGS. 1C–1E | 85, 83 | Explicitly described |
-| 9 | Mold compound covers portions of dies, metallic pad and heat spreader | Detailed Description, FIGS. 1A–1E | 70, 40, 50, 22, 80 | Explicitly described |
+| 9 | Mold compound covering specified package portions | Claim 1 — mold compound covers portions of the first semiconductor die, second semiconductor die, metallic pad, and heat spreader | US20220238424A1, paragraph [0041]; FIG. 1E; mold compound 70; first and second semiconductor dies 50 and 40; metallic pad 22; heat spreader 80 |
 
 ### Functional Interpretation
 
@@ -4089,7 +4089,7 @@ The purpose is to improve the transparency, accuracy, and reproducibility of the
 | 6 | Switching-control relationship | Claim 1 – first die controls switching of transistors in second die | US20220238424A1; FIG. 2; control die 50; semiconductor die 40; power-stage gate wire bonds 39 |
 | 7 | Heat spreader thermally coupled to second die through electrically insulating material | Claim 1 – heat spreader over second die with insulating material in the gap | US20220238424A1, paragraphs [0034]–[0036]; FIG. 1E; heat spreader 80; contact pad 82; insulating material 98; gap 72 |        
 | 8 | Exposed pad and protrusion geometry | Claim 1 – heat spreader includes an exposed pad and a protrusion | US20220238424A1, paragraph [0032]; FIG. 1D; heat spreader 80; exposed pad 85; protrusion 83; contact pad 82 |              
-| 9 | Mold compound covering specified package portions | Claim 1 – mold compound covers portions of the dies, metallic pad, and heat spreader | US20220238424A1, paragraph [0041]; FIGS. 1A–1E; mold compound 70 |
+| 9 | Mold compound covering specified package portions | Claim 1 — mold compound covers portions of the first semiconductor die, second semiconductor die, metallic pad, and heat spreader | US20220238424A1, paragraph [0041]; FIG. 1E; mold compound 70; first and second semiconductor dies 50 and 40; metallic pad 22; heat spreader 80 |
 | 10 | Manufacturing arrangement | Not an additional limitation of Claim 1 | FIGS. 4A–4B, FIGS. 5A–5D and FIG. 6 |
 
 ### 51.4 Evidence Interpretation
