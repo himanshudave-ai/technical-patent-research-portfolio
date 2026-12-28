@@ -2306,7 +2306,7 @@ The examined disclosure does not by itself establish all structural and function
 
 **Assignee:** Texas Instruments Incorporated
 
-**Stated Provisional Priority Date:** 31 December 2019
+**Priority Date:** 30 December 2019
 
 **Grant Publication Date:** 12 April 2022
 
@@ -2326,9 +2326,7 @@ The document describes:
 
 The disclosed package architecture is technically close to the subject matter being investigated.
 
-However, the stated provisional priority date is 31 December 2019, whereas the target patent lists a priority date of 30 December 2019.
-
-Therefore, this document is recorded as a related technical document requiring further priority-chain and patent-family verification. It is not classified as qualifying earlier prior art on the basis of the currently examined dates.
+The patent record identifies 30 December 2019 as the priority date of US11302615B2, which is the same as the listed priority date of the target patent US11923281B2. The two documents are related through a parent–continuation relationship. Therefore, US11302615B2 should be treated as a related parent-family patent rather than an independent earlier prior-art reference merely because its grant publication date is earlier.
 
 ### 39.6 Candidate Patent 3 – EP4517810A1
 
@@ -2365,7 +2363,7 @@ Because its filing and publication dates are after the target patent's stated pr
 | Patent | Date Position | Technical Focus | Initial Classification |
 |---|---|---|---|
 | US8487417B2 | Earlier | Die attach pad, heat sink, encapsulation, isolation | Potentially relevant earlier reference |
-| US11302615B2 | Stated provisional date after target priority | Isolated heat spreader and multi-die package | Related technical document; date verification required |
+| US11302615B2 | Same priority date as target | Isolated heat spreader and multi-die package | Related parent-family patent; not an independent earlier reference |
 | EP4517810A1 | Later filing and publication | Electrically isolated thermal material | Later technical reference |
 
 ### 39.8 Preliminary Search Findings
@@ -2374,7 +2372,7 @@ The initial search identified different approaches to semiconductor package ther
 
 US8487417B2 provides earlier disclosure concerning die attach pads, semiconductor dies, encapsulation, heat-sink mounting, and electrical isolation.
 
-US11302615B2 contains closely related technical features, but its stated provisional priority date is later than the target patent's listed priority date. Its legal and family relationship requires further verification.
+US11302615B2 contains closely related technical features and shares the same listed priority date of 30 December 2019 as the target patent. It is identified as a parent-family patent related to US11923281B2 through a continuation relationship. It should therefore be evaluated as a related family document, not automatically treated as independent earlier prior art.
 
 EP4517810A1 describes another thermal isolation arrangement but is a later-filed and later-published document.
 
