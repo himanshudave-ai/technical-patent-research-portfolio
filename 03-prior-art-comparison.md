@@ -213,8 +213,8 @@ To identify supporting technical disclosures in the Detailed Description and dra
 | 4 | Second semiconductor die electrically connected to second set of leads | Detailed Description, wire bond connections | 40, 23, 35 | Functional mapping; lead sets are not separately numbered |
 | 5 | First semiconductor die electrically connected to second semiconductor die | Detailed Description, electrical connections between bond pads | 37, 39 | Explicitly described |
 | 6 | First semiconductor die controls switching of transistors in second semiconductor die | Detailed Description, FIG. 2 | 50, 40, 39 | Explicitly described functionally |
-| 7 | Heat spreader attached to second semiconductor die through electrically insulating material | Detailed Description, FIGS. 1C and 1E | 80, 40, 98 | Explicitly described |
-| 8 | Heat spreader includes exposed pad and protrusion | Detailed Description, FIGS. 1C–1E | 85, 83 | Explicitly described |
+| 7 | Heat spreader attached to second semiconductor die through electrically insulating material | Detailed Description, paragraphs [0034]–[0036]; FIGS. 1C and 1E | 80, 40, 98 | Explicitly described |
+| 8 | Heat spreader includes an exposed pad and a protrusion | Detailed Description, paragraph [0032]; FIG. 1D | 80, 85, 83 | Explicitly described |
 | 9 | Mold compound covers portions of the first and second semiconductor dies, metallic pad, and heat spreader | Detailed Description, paragraph [0041]; FIG. 1E | 70, 40, 50, 22, 80 | Claim 1 limitation; specification and figure support identified |
 
 ### Functional Interpretation
