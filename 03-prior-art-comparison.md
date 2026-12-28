@@ -215,7 +215,7 @@ To identify supporting technical disclosures in the Detailed Description and dra
 | 6 | First semiconductor die controls switching of transistors in second semiconductor die | Detailed Description, FIG. 2 | 50, 40, 39 | Explicitly described functionally |
 | 7 | Heat spreader attached to second semiconductor die through electrically insulating material | Detailed Description, FIGS. 1C and 1E | 80, 40, 98 | Explicitly described |
 | 8 | Heat spreader includes exposed pad and protrusion | Detailed Description, FIGS. 1C–1E | 85, 83 | Explicitly described |
-| 9 | Mold compound covering specified package portions | Claim 1 — mold compound covers portions of the first semiconductor die, second semiconductor die, metallic pad, and heat spreader | US20220238424A1, paragraph [0041]; FIG. 1E; mold compound 70; first and second semiconductor dies 50 and 40; metallic pad 22; heat spreader 80 |
+| 9 | Mold compound covers portions of the first and second semiconductor dies, metallic pad, and heat spreader | Detailed Description, paragraph [0041]; FIG. 1E | 70, 40, 50, 22, 80 | Claim 1 limitation; specification and figure support identified |
 
 ### Functional Interpretation
 
