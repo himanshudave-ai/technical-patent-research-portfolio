@@ -2605,7 +2605,7 @@ The analysis focuses on application history, shared priority information, claim 
 - Grant Publication Date: 5 March 2024
 - Assignee: Texas Instruments Incorporated
 
-The patent records identify US17/719,246 as a continuation application of US16/840,407. Both applications claim the same priority date and belong to the same patent family.
+The patent records identify US17/719,246 as a continuation application of US16/840,407. Both applications are listed with the same priority date of 30 December 2019 and belong to the same patent family. However, the listing of a common priority date does not, by itself, establish that every claim in the continuation application is entitled to that date. Priority entitlement must be assessed on a claim-by-claim basis by examining whether the relevant claim limitations are adequately supported by the parent application's original disclosure.
 
 ### 41.3 Parent–Continuation Relationship
 
@@ -2731,9 +2731,11 @@ The comparison also demonstrates the importance of reviewing each independent cl
 
 ### 41.9 Prior-Art Classification and Scope Limitation
 
-US11302615B2 should be recorded as a related parent-family patent, not treated as an independent earlier prior-art reference against US11923281B2 merely because its grant publication date is earlier.
+US11302615B2 should be identified as the parent-family patent of US11923281B2. Its earlier grant publication date alone does not establish that it qualifies as independent prior art against the continuation patent. The prior-art effect and effective priority date must be assessed in light of the applicable patent-law provisions and the claim-specific support available in the parent application's original disclosure.
 
 Both records identify 30 December 2019 as the priority date, and the patent records identify US11923281B2 as a continuation of US11302615B2.
+
+The present comparison does not independently verify whether every limitation of Claim 1 of US11923281B2 is supported by the original disclosure of US16/840,407. In particular, the two-die configuration, die-to-die electrical connection, and switching-control relationship should be checked against the parent application's original specification, drawings, and prosecution record before drawing any conclusion about the effective priority date of the continuation claim.
 
 Any legal assessment concerning prior-art effect, effective filing dates, priority entitlement, or claim validity requires a separate review of the complete prosecution records and applicable patent law.
 
