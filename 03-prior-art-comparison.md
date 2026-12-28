@@ -4086,10 +4086,10 @@ The purpose is to improve the transparency, accuracy, and reproducibility of the
 | 3 | Two semiconductor dies attached to the metallic pad | Claim 1 – first and second dies attached to metallic pad | FIGS. 1A–1E; dies 40 and 50 |
 | 4 | Separate electrical connections to respective lead sets | Claim 1 – respective lead connections | FIGS. 1A–1E; wire bonds and leads |
 | 5 | Electrical connection between the two dies | Claim 1 – first die electrically connected to second die | FIG. 2; inter-die control connection |
-| 6 | Switching-control relationship | Claim 1 – first die controls switching of transistors in second die | FIG. 2; control die 50 and power-stage die 40 |
-| 7 | Heat spreader attached through electrically insulating material | Claim 1 – heat spreader attached to second die via insulating material | FIGS. 1A–1E; heat spreader 80 and insulating material 98 |
-| 8 | Exposed pad and protrusion | Claim 1 – exposed pad and protrusion | FIGS. 1A–1E; exposed pad 85 and protrusion 83 |
-| 9 | Mold compound covering specified package portions | Claim 1 – mold compound coverage | FIGS. 1A–1E; mold compound 70 |
+| 6 | Switching-control relationship | Claim 1 – first die controls switching of transistors in second die | US20220238424A1, paragraph [0043]; FIG. 2; control die 50; semiconductor die 40; power-stage gate wire bonds 39 |
+| 7 | Heat spreader attached through electrically insulating material | Claim 1 – heat spreader attached to second die via insulating material | US20220238424A1, paragraphs [0034]–[0036]; FIGS. 1A–1E; heat spreader 80; insulating material 98; gap 72 |        
+| 8 | Exposed pad and protrusion | Claim 1 – heat spreader includes exposed pad and protrusion | US20220238424A1, paragraph [0033]; FIGS. 1A–1E; heat spreader 80; exposed pad 85; protrusion 83; contact pad 82 |               
+| 9 | Mold compound covering specified package portions | Claim 1 – mold compound covers portions of the dies, metallic pad, and heat spreader | US20220238424A1, paragraph [0041]; FIGS. 1A–1E; mold compound 70 |
 | 10 | Manufacturing arrangement | Not an additional limitation of Claim 1 | FIGS. 4A–4B, FIGS. 5A–5D and FIG. 6 |
 
 ### 51.4 Evidence Interpretation
