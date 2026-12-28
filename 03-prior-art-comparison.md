@@ -4060,7 +4060,7 @@ The analysis does not independently establish anticipation, novelty, inventive s
 A formal patentability or infringement assessment requires complete patent-document review, appropriate claim interpretation, relevant priority-date analysis, and application of the applicable patent-law standards.
 
 
-## Section 51 – Technical Feature-to-Evidence Traceability Matrix
+## 51. Technical Feature-to-Evidence Traceability Matrix
 
 ### 51.1 Objective
 
