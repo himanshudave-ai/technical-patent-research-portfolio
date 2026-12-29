@@ -30,6 +30,18 @@ A preliminary element-by-element mapping of Independent Claim 1, covering semico
 
 [View Claim Chart](./02-claim-chart.md)
 
+### 3. Prior-Art Comparison — US11923281B2
+
+A preliminary technical comparison of selected patent claims and disclosures, including feature mapping, structural relationships, and engineering distinctions.
+
+[View Prior-Art Comparison](./03-prior-art-comparison.md)
+
+### 4. Prior-Art Search Log
+
+A documented record of patent search strategy, identified candidate references, and the verification status of relevant technical disclosures.
+
+[View Prior-Art Search Log](./04-prior-art-search-log.md)
+
 ## Research Methodology
 
 1. Identify the relevant patent and define the analysis scope.
