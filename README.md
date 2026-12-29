@@ -42,6 +42,14 @@ A documented record of patent search strategy, identified candidate references, 
 
 [View Prior-Art Search Log](./04-prior-art-search-log.md)
 
+### 5. Technical Research Case Study — US11923281B2
+
+An independent technical case study examining semiconductor package architecture, electrical isolation, heat-spreader configuration, Claim 1 limitations, and engineering relationships.
+
+[View Technical Research Case Study](./05-technical-research-case-study.md)
+
+[View Source Patent](https://patents.google.com/patent/US11923281B2/en)
+
 ## Research Methodology
 
 1. Identify the relevant patent and define the analysis scope.
