@@ -6667,17 +6667,25 @@ This is a technical disclosure review and does not independently establish the l
 
 ### 81.4 Distinguishing Claimed Features from Implementation Details
 
-The following distinctions are important:
+A technical review of US11923281B2 should distinguish between the limitations expressly recited in Claim 1 and the specific implementations described in the patent specification.
 
-| Category | Interpretation |
-|---|---|
-| Express claim limitation | A feature or relationship stated in the claim |
-| Specification implementation | A disclosed way of implementing a claimed feature |
-| Optional embodiment detail | An implementation choice that may not be required by the claim |
-| Alternative embodiment | A different disclosed implementation |
-| Engineering inference | A technical interpretation derived from the disclosure |
+The following examples illustrate how these categories should be treated during the analysis.
 
-This classification helps prevent an embodiment-specific detail from being incorrectly introduced into the claim analysis.
+| **Category** | **Patent-specific example** | **Interpretation** |
+|---|---|---|
+| Express claim limitation | Heat spreader attached to the second semiconductor die through electrically insulating material | The stated structural relationship is part of the selected Claim 1 language. |
+| Specification implementation | The disclosed arrangement involving power-stage die (40), insulating material (98), and heat spreader (80) | Describes a technical implementation of the claimed relationship. |
+| Optional embodiment detail | Particular insulating materials or interface configurations described as examples | Should not automatically be treated as mandatory claim limitations. |
+| Alternative embodiment | Alternative package or heat-spreader configurations disclosed in the specification | Must be examined separately to determine their relationship to the claim language. |
+| Engineering inference | Interpretation of component positioning or possible thermal-interface function based on the disclosed arrangement | Should be identified as an analytical interpretation rather than an express statement of the claim. |
+
+A further distinction should be maintained between a feature being illustrated in a figure and that feature being expressly required by the claim.
+
+For example, reference numerals and geometric details shown in the package figures may help explain the disclosed implementation. However, those details should not be imported into Claim 1 unless the claim language requires them.
+
+The analysis should therefore record the exact claim wording separately from the specification passage, figure reference, and engineering interpretation supporting each observation.
+
+This approach reduces the risk of confusing an illustrated embodiment with the full scope of an independent claim and keeps the technical comparison traceable to the patent disclosure.
 
 ### 81.5 Support Assessment Matrix
 
