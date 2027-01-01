@@ -6643,16 +6643,27 @@ The figure references and reference numerals identify disclosed implementation m
 
 ### 81.3 Embodiment-Level Technical Support
 
-The specification should be examined to identify:
+For US11923281B2, the disclosed package embodiments should be examined to determine how the structural and functional relationships recited in Claim 1 are implemented in the specification.
 
-1. The principal package embodiment associated with the selected claim.
-2. Alternative component arrangements described in the specification.
-3. Optional materials and interface configurations.
-4. Manufacturing variations that produce the disclosed package structure.
-5. Technical relationships that remain consistent across the described embodiments.
-6. Features that are specific to an individual embodiment.
+The following technical aspects provide a focused basis for this examination:
 
-An optional embodiment detail should not automatically be treated as a mandatory limitation of the independent claim.
+1. **Die arrangement:** FIGS. 1A–1E illustrate package configurations involving the control die (50), power-stage die (40), and common metallic pad (22). The analysis should examine their relative positioning and attachment arrangement.
+
+2. **Electrical interconnections:** The disclosed wire-bond connections, including reference numerals 34, 35, 36, 37, and 39, should be examined to understand the electrical paths between the dies and package leads.
+
+3. **Heat-spreader interface:** The relationship between the power-stage die (40), electrically insulating material (98), and heat spreader (80) should be evaluated to identify the disclosed attachment and insulation arrangement.
+
+4. **Heat-spreader geometry:** The exposed pad (85) and protrusion (83) should be examined in the context of the illustrated package structure and their relationship to the surrounding encapsulation.
+
+5. **Encapsulation:** The mold compound (70) should be examined to identify which package components are covered and which structural portions remain exposed.
+
+6. **Manufacturing implementation:** FIGS. 5A–5D and FIG. 6 should be examined to understand the disclosed manufacturing sequence and how the resulting package structure is formed.
+
+The specification also describes implementation choices and material alternatives. These should be recorded separately from features expressly required by Claim 1.
+
+An illustrated configuration should not automatically be treated as a mandatory limitation of the independent claim. Each technical observation should be tied to the relevant claim language, specification passage, figure, and reference numeral where available.
+
+This is a technical disclosure review and does not independently establish the legal sufficiency of written-description support or claim validity.
 
 ### 81.4 Distinguishing Claimed Features from Implementation Details
 
