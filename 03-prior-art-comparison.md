@@ -6627,19 +6627,33 @@ The analysis should distinguish between features required by a claim and additio
 
 ### 81.2 Claim Limitation and Embodiment Relationship
 
-For US11923281B2, Claim 1 limitations should be examined against the disclosed package structures, component relationships, and implementation details in the specification.
+For US11923281B2, Claim 1 should be examined against the technical structures, component relationships, and implementation details disclosed in the patent specification.
+
+The following table identifies the principal Claim 1 features and the corresponding technical implementation material requiring examination.
 
 | **Claim Feature** | **Disclosed Technical Implementation** | **Relevant Figures and Reference Numerals** | **Technical Support Question** |
 |---|---|---|---|
-| Metallic pad and leads | Conductive package structure supporting the semiconductor dies and external electrical connections | FIGS. 1A–1E; metallic pad 22 and leads 23 | How are the metallic pad and lead structures arranged within the package? |
-| First and second semiconductor dies | Control die and power-stage die arranged on the common metallic pad | FIGS. 1A–1E and FIG. 2; dies 50 and 40, respectively | How are the two dies positioned and functionally related? |
-| Electrical interconnections | Bond-wire connections between die bond pads and package leads or other electrical nodes | FIGS. 1A–1E; wire bonds 34, 35, 36, 37, and 39 | How are the electrical connections implemented in the disclosed package? |
-| Heat spreader arrangement | Heat spreader positioned in relation to the power-stage die through an electrically insulating interface | FIGS. 1A–1E; heat spreader 80 and insulating material 98 | How is the heat spreader attached while maintaining electrical insulation? |
-| Exposed pad and protrusion | Heat-spreader geometry including an exposed pad and a protruding structural portion | FIGS. 1A–1E; exposed pad 85 and protrusion 83 | How are the exposed pad and protrusion incorporated into the package structure? |
-| Mold compound coverage | Encapsulation of selected portions of the package components while retaining specified exposed regions | FIGS. 1A–1E; mold compound 70 | Which package portions are covered by the mold compound and which remain exposed? |
-| Manufacturing implementation | Disclosed manufacturing sequence for forming the package structure and its component interfaces | FIGS. 5A–5D and FIG. 6 | How are the disclosed structural relationships produced during manufacturing? |
+| Metallic pad and leads | Metallic leadframe 20 includes metallic pad 22 and leads 23. The metallic pad supports the semiconductor dies, while the leads provide electrical connections to external components. | FIGS. 1A–1E; reference numerals 20, 22 and 23. | How are the metallic pad and lead structures arranged within the package, and what functions do they perform? |
+| First and second semiconductor dies | The package includes a control die 50 and a power-stage die 40 arranged in relation to the common metallic pad 22. | FIGS. 1A–1E and FIG. 2; reference numerals 22, 40 and 50. | How are the two semiconductor dies positioned, attached, and functionally related? |
+| Electrical interconnections | Bond-wire connections provide electrical paths between die bond pads and package leads or other electrical nodes. | FIGS. 1A–1E; wire-bond reference numerals 34, 35, 36, 37 and 39. | How are the electrical connections between the dies and package terminals implemented? |
+| Die-to-die electrical and control relationship | The disclosed control die is functionally associated with the power-stage die and controls switching of transistors in the power-stage die. | FIG. 2; reference numerals 40 and 50. | How does the control die provide the claimed switching-control relationship with the second semiconductor die? |
+| Heat-spreader arrangement | Heat spreader 80 is positioned relative to the power-stage die 40 through electrically insulating material 98. | FIGS. 1A–1E; reference numerals 40, 80 and 98. | How is the heat spreader attached to the power-stage die while maintaining electrical insulation? |
+| Exposed pad and protrusion | The heat spreader includes an exposed pad 85 and a protruding structural portion 83 as part of its disclosed geometry. | FIGS. 1A–1E; reference numerals 80, 83 and 85. | How are the exposed pad and protrusion incorporated into the package structure? |
+| Mold compound coverage | Mold compound 70 encapsulates selected portions of the package components while leaving specified structural portions exposed. | FIGS. 1A–1E; reference numeral 70. | Which package components and structural portions are covered by the mold compound, and which remain exposed? |
 
 The figure references and reference numerals identify disclosed implementation material for further examination. Their presence does not, by itself, establish that every illustrated detail is a mandatory limitation of Claim 1.
+
+The technical implementation should be assessed separately from the exact claim language. In particular, a specification figure may illustrate a particular arrangement without making every geometric detail, material choice, or manufacturing feature part of the independent claim.
+
+For each feature, the review should distinguish between:
+
+1. The express wording of the relevant Claim 1 limitation.
+2. The specification passage describing the corresponding implementation.
+3. The figure and reference numerals illustrating the structure.
+4. Any alternative or optional implementation disclosed in the specification.
+5. Any engineering interpretation that goes beyond the express disclosure.
+
+Exact paragraph references and supporting passages should be added only after checking the complete patent specification. No paragraph number or technical relationship should be inferred without verification.
 
 ### 81.3 Embodiment-Level Technical Support
 
