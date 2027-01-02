@@ -6657,27 +6657,97 @@ Exact paragraph references and supporting passages should be added only after ch
 
 ### 81.3 Embodiment-Level Technical Support
 
-For US11923281B2, the disclosed package embodiments should be examined to determine how the structural and functional relationships recited in Claim 1 are implemented in the specification.
+The detailed description of US11923281B2 provides a specific package implementation that can be examined against the structural and functional relationships recited in Claim 1.
 
-The following technical aspects provide a focused basis for this examination:
+The principal example is semiconductor package 10, illustrated in FIGS. 1A–1E. The disclosed implementation combines a power-stage semiconductor die, an integrated control die, a metallic leadframe, wire-bond interconnections, and an electrically isolated heat spreader.
 
-1. **Die arrangement:** FIGS. 1A–1E illustrate package configurations involving the control die (50), power-stage die (40), and common metallic pad (22). The analysis should examine their relative positioning and attachment arrangement.
+#### 81.3.1 Principal Package Embodiment
 
-2. **Electrical interconnections:** The disclosed wire-bond connections, including reference numerals 34, 35, 36, 37, and 39, should be examined to understand the electrical paths between the dies and package leads.
+The specification identifies semiconductor die 40, which includes a power stage, and control die 50. Both dies are mounted side-by-side on surface 43 of metallic pad 22 of leadframe 20.
 
-3. **Heat-spreader interface:** The relationship between the power-stage die (40), electrically insulating material (98), and heat spreader (80) should be evaluated to identify the disclosed attachment and insulation arrangement.
+The dies are electrically connected to leads 23 and to each other through wire bonds 34, 35, 36, 37 and 39.
 
-4. **Heat-spreader geometry:** The exposed pad (85) and protrusion (83) should be examined in the context of the illustrated package structure and their relationship to the surrounding encapsulation.
+**Relevant disclosure:** Paragraphs [0019]–[0022]; FIGS. 1A–1E; reference numerals 20, 22, 23, 40 and 50.
 
-5. **Encapsulation:** The mold compound (70) should be examined to identify which package components are covered and which structural portions remain exposed.
+This embodiment provides a concrete technical example for examining the relationship between the two semiconductor dies, their common supporting pad, and their electrical interconnections.
 
-6. **Manufacturing implementation:** FIGS. 5A–5D and FIG. 6 should be examined to understand the disclosed manufacturing sequence and how the resulting package structure is formed.
+The identification of die 40 as the power-stage die and die 50 as the control die is a functional mapping based on the disclosed embodiment. It should be distinguished from the generic first-die and second-die terminology used in Claim 1.
 
-The specification also describes implementation choices and material alternatives. These should be recorded separately from features expressly required by Claim 1.
+#### 81.3.2 Electrical and Functional Relationship Between the Dies
 
-An illustrated configuration should not automatically be treated as a mandatory limitation of the independent claim. Each technical observation should be tied to the relevant claim language, specification passage, figure, and reference numeral where available.
+The specification describes electrical connections between the power-stage die and control die through wire bonds.
 
-This is a technical disclosure review and does not independently establish the legal sufficiency of written-description support or claim validity.
+The power-stage gate is connected to the control die through power-stage gate wire bonds 39. FIG. 2 illustrates an example in which control die 50 controls switching of the power FET in semiconductor die 40 through gate-drive output 129.
+
+**Relevant disclosure:** FIG. 2; reference numerals 39, 40, 50 and 129; detailed description of the electrical connections and control function.
+
+This disclosure provides technical context for examining the claimed relationship between the two semiconductor dies and the switching-control function.
+
+#### 81.3.3 Heat-Spreader and Electrical-Isolation Arrangement
+
+The principal embodiment includes heat spreader 80 positioned over the active side of semiconductor die 40.
+
+Contact pad 82 of the heat spreader is thermally coupled to semiconductor die 40 through electrically insulating material 98. The insulating material physically and electrically separates the heat spreader from the semiconductor die.
+
+The specification identifies possible implementations of insulating material 98, including mold compound 70, a non-conductive thermal interface material, and a ceramic shim.
+
+**Relevant disclosure:** FIGS. 1A–1E; reference numerals 40, 70, 80, 82 and 98; detailed description of the heat-spreader interface.
+
+The disclosed arrangement therefore combines thermal coupling with electrical isolation. The particular material selected is an implementation alternative and should not automatically be treated as a mandatory limitation of Claim 1.
+
+#### 81.3.4 Heat-Spreader Geometry and Wire-Bond Clearance
+
+The heat spreader includes exposed pad 85 and protrusion 83.
+
+The specification explains that the size and shape of protrusion 83 are selected to maintain clearance between the heat spreader and the wire bonds. It also describes gap 72 between the active surface of semiconductor die 40 and contact pad 82.
+
+The disclosed dimensional examples are implementation details and should not be interpreted as fixed numerical requirements unless expressly recited in the relevant claim.
+
+**Relevant disclosure:** FIG. 1E; reference numerals 72, 74, 80, 82, 83 and 85; detailed description of heat-spreader dimensions and wire-bond clearance.
+
+#### 81.3.5 Encapsulation and Exposed Package Surfaces
+
+Mold compound 70 forms an overmold around semiconductor die 40 and the associated wire bonds. It also partially covers metallic pad 22 and heat spreader 80.
+
+The disclosed arrangement leaves portions of the metallic pad and heat spreader exposed on opposite outer surfaces of the package.
+
+**Relevant disclosure:** FIGS. 1A–1E; reference numerals 12, 14, 22, 40, 70 and 80; detailed description of package encapsulation.
+
+This implementation should be examined to distinguish the encapsulated portions of the package from the surfaces that remain exposed.
+
+#### 81.3.6 Manufacturing Implementation
+
+The specification also describes manufacturing arrangements using leadframe strip 320 and heat-spreader strip 380.
+
+The disclosed process includes mounting semiconductor dies on leadframe pads, forming wire-bond connections, positioning electrically insulating material, aligning the heat-spreader strip, and molding the assembly.
+
+**Relevant disclosure:** FIGS. 4A–4B, FIGS. 5A–5D and FIG. 6; reference numerals 320 and 380, together with the corresponding package components.
+
+These manufacturing details help explain how the disclosed package structure may be produced. They should be distinguished from the structural limitations of the finished package recited in Claim 1.
+
+#### 81.3.7 Alternative Embodiment
+
+FIG. 7 describes semiconductor package 510, which is similar to package 10 but includes heat spreader 580 with an additional protrusion 587 and electrically insulating material 598 adjacent to control die 50.
+
+This alternative arrangement provides an additional heat-spreading interface for the control die.
+
+**Relevant disclosure:** FIG. 7; reference numerals 510, 580, 587 and 598.
+
+The FIG. 7 arrangement should be recorded as an alternative embodiment. Its additional protrusion and insulating interface should not automatically be imported into the analysis of Claim 1 or treated as requirements of the principal package embodiment.
+
+#### 81.3.8 Technical Assessment
+
+The examined specification provides implementation-level disclosure for the principal package arrangement, including:
+
+1. Side-by-side mounting of the power-stage die and control die on a common metallic pad.
+2. Electrical interconnections between the dies and package leads.
+3. A control-signal relationship between the control die and power-stage die.
+4. A heat spreader thermally coupled to the power-stage die through electrically insulating material.
+5. Exposed heat-spreader geometry and associated wire-bond clearance.
+6. Mold-compound encapsulation with selected package surfaces remaining exposed.
+7. Manufacturing steps and an alternative heat-spreader configuration.
+
+These disclosures provide technical context for examining the selected Claim 1 limitations. The assessment remains limited to the identified embodiments and passages; it does not independently establish legal claim support, written-description sufficiency, enablement, or claim validity.
 
 ### 81.4 Distinguishing Claimed Features from Implementation Details
 
